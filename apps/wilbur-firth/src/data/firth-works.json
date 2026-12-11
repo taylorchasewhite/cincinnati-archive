@@ -17,20 +17,32 @@
     "planNumber": "New American #2",
     "copyrightId": null,
     "cost": null,
-    "meta": {},
+    "meta": {
+      "Auditor Parcel": "004400040088",
+      "Year Built (Auditor)": "1935",
+      "Living Area": "2,765 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$565,260"
+    },
     "summary": "Illustration 2 in the July exhibition page names The James P. Mulford Co. as builder and Wilbur M. Firth as architect. The editors described the houses as under construction ahead of their fall exhibition.[12]",
     "notes": [
       "A newspaper rendering, not a signed working sheet or the floor plan. The caption does not credit Harry D. Long on this house.",
       "Cincinnati Times-Star, July 31, 1935, page 31. Noncommercial reproduction permission reported by the blog publisher."
     ],
-    "lat": 39.131665,
-    "lng": -84.434547,
+    "lat": 39.131649,
+    "lng": -84.434374,
     "images": [
       {
         "src": "https://old.taylorchasewhite.com/wp-content/uploads/firth-new-american-paxton-1935.jpg",
         "alt": "Exterior rendering for 1112 Paxton Road, south of Linwood Road, Hyde Park, with builder and architect named below.",
         "caption": "Exhibition drawing and caption 2",
         "category": "drawing"
+      },
+      {
+        "src": "photos/auditor/wf-paxton-1935.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 1112 Paxton Ave",
+        "caption": "Hamilton County Auditor exterior photo ? 1112 Paxton Ave (Parcel 004400040088, built 1935).",
+        "category": "county"
       }
     ]
   },
@@ -87,14 +99,20 @@
     "planNumber": "1925?1926 Music Hall Model",
     "copyrightId": null,
     "cost": null,
-    "meta": {},
+    "meta": {
+      "Auditor Parcel": "013100070046",
+      "Year Built (Auditor)": "1928",
+      "Living Area": "1,257 sq ft",
+      "Stories": "1.0",
+      "Auditor Value": "$185,000"
+    },
     "summary": "A signed five-room English bungalow design published in the Cincinnati Post on March 17, 1925, page 31. Friends of Music Hall reports that the 1926 exposition reused a mirrored version, built by H. C. Stanforth. The eventual location of the 1925 model itself is unresolved.[19] [20] [21]",
     "notes": [
       "Exterior elevation only; no dimensioned floor plan or working drawing set recovered. The 1925 and 1926 models should not be treated as the same physical building.",
       "Public-domain United States drawing published in 1925; source image via Friends of Music Hall."
     ],
-    "lat": 39.173528,
-    "lng": -84.467398,
+    "lat": 39.173378,
+    "lng": -84.467115,
     "images": [
       {
         "src": "https://old.taylorchasewhite.com/wp-content/uploads/wilbur-firth-english-bungalow-1925.jpg",
@@ -137,6 +155,12 @@
         "alt": "4818 Reading Rd — county photo indexed 08/22/2021",
         "caption": "4818 Reading Rd — county photo indexed 08/22/2021",
         "category": "county"
+      },
+      {
+        "src": "photos/auditor/wf-everymans-home.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 4818 Reading Rd",
+        "caption": "Hamilton County Auditor exterior photo ? 4818 Reading Rd (Parcel 013100070046, built 1928).",
+        "category": "county"
       }
     ]
   },
@@ -158,14 +182,20 @@
     "planNumber": "1927 Music Hall Model (Avalon)",
     "copyrightId": null,
     "cost": null,
-    "meta": {},
+    "meta": {
+      "Auditor Parcel": "013100070048",
+      "Year Built (Auditor)": "1927",
+      "Living Area": "2,240 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$268,840"
+    },
     "summary": "The signed drawing shows an arched porch, tiled roof and grouped windows. Friends of Music Hall identifies it as the 1927 model, published in the Cincinnati Enquirer on March 12, page 26, and describes its reconstruction at Reading Road and Avonlea. CityBeat identifies the surviving model at 4788 Reading Road.[33] [20] [21]",
     "notes": [
       "A presentation drawing, not a recovered floor-plan set. Later advertisements changed the room-count description.",
       "Public-domain United States drawing published in 1927; source image via Friends of Music Hall."
     ],
-    "lat": 39.172856,
-    "lng": -84.467589,
+    "lat": 39.172825,
+    "lng": -84.467375,
     "images": [
       {
         "src": "https://old.taylorchasewhite.com/wp-content/uploads/firth-music-hall-1927.jpg",
@@ -201,6 +231,12 @@
         "src": "https://old.taylorchasewhite.com/wp-content/uploads/firth-exterior-1310007004800-5.jpg",
         "alt": "4788 Reading Rd — county photo indexed 06/24/2021",
         "caption": "4788 Reading Rd — county photo indexed 06/24/2021",
+        "category": "county"
+      },
+      {
+        "src": "photos/auditor/wf-avalon-1927.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 4788 Reading Rd",
+        "caption": "Hamilton County Auditor exterior photo ? 4788 Reading Rd (Parcel 013100070048, built 1927).",
         "category": "county"
       }
     ]
@@ -258,14 +294,20 @@
     "planNumber": "M-509 / 1930 Home Beautiful",
     "copyrightId": null,
     "cost": null,
-    "meta": {},
+    "meta": {
+      "Auditor Parcel": "013100070143",
+      "Year Built (Auditor)": "1930",
+      "Living Area": "1,598 sq ft",
+      "Stories": "1.0",
+      "Auditor Value": "$121,320"
+    },
     "summary": "A signed rendering published in the Cincinnati Enquirer on March 5, 1930, page 7, shows a stepped parapet and large arched window. The model was promoted as modernistic. The separate M-509 copyright entries below document designs for the exposition, but their missing blueprint sheets cannot yet be compared with this rendering.[34] [20] [21] [46] [47]",
     "notes": [
       "No floor plan is visible in this image. The cataloged M-509 / M-509-A sheets are separate records, not recovered images of this house.",
       "Public-domain United States drawing published in 1930; source image via Friends of Music Hall."
     ],
-    "lat": 39.171815,
-    "lng": -84.467905,
+    "lat": 39.171949,
+    "lng": -84.467555,
     "images": [
       {
         "src": "https://old.taylorchasewhite.com/wp-content/uploads/firth-modernistic-1930.jpg",
@@ -325,6 +367,12 @@
         "src": "https://old.taylorchasewhite.com/wp-content/uploads/firth-exterior-1310007014300-9.jpg",
         "alt": "4762 Reading Rd — county photo indexed 06/24/2021",
         "caption": "4762 Reading Rd — county photo indexed 06/24/2021",
+        "category": "county"
+      },
+      {
+        "src": "photos/auditor/wf-modernistic-1930.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 4762 Reading Rd",
+        "caption": "Hamilton County Auditor exterior photo ? 4762 Reading Rd (Parcel 013100070143, built 1930).",
         "category": "county"
       }
     ]
@@ -786,15 +834,20 @@
     "cost": null,
     "meta": {
       "Publication": "1934-02-28",
-      "Deposit received": "1934-03-06"
+      "Deposit received": "1934-03-06",
+      "Auditor Parcel": "024700010067",
+      "Year Built (Auditor)": "1935",
+      "Living Area": "1,846 sq ft",
+      "Stories": "1.0",
+      "Auditor Value": "$176,820"
     },
     "summary": "Three blueprint sheets: floor plan and four elevations.[48] [20] [21]",
     "notes": [
       "The application card supplies a March 6 deposit receipt and three-sheet description absent from the short printed-register entry. Friends of Music Hall describes a seven-room English Barn design, later rebuilt at 1526 Wittekind Terrace; no blueprint images are recovered here.",
       "Historical factual copyright application on a U.S. government form; scans credited to the U.S. Copyright Office / Library of Congress."
     ],
-    "lat": 39.206039,
-    "lng": -84.544077,
+    "lat": 39.2064,
+    "lng": -84.544392,
     "images": [
       {
         "src": "https://old.taylorchasewhite.com/wp-content/uploads/firth-card-1040a.jpg",
@@ -836,6 +889,12 @@
         "src": "https://old.taylorchasewhite.com/wp-content/uploads/firth-exterior-2470001006700-5.jpg",
         "alt": "1526 Wittekind Te — county photo indexed 06/14/2021",
         "caption": "1526 Wittekind Te — county photo indexed 06/14/2021",
+        "category": "county"
+      },
+      {
+        "src": "photos/auditor/wf-registration-1040.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 1526 Wittekind Te",
+        "caption": "Hamilton County Auditor exterior photo ? 1526 Wittekind Te (Parcel 024700010067, built 1935).",
         "category": "county"
       }
     ]
@@ -885,15 +944,34 @@
     "planNumber": "AAC Plan 2234-31",
     "copyrightId": null,
     "cost": "Lot 3, Torrens Cert. 3477",
-    "meta": {},
+    "meta": {
+      "Auditor Parcel": "001900040003",
+      "Year Built (Auditor)": "1931",
+      "Living Area": "1,870 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$382,060"
+    },
     "summary": "The Cincinnati Enquirer approval names a residence at 1119 Salisbury Drive for Harry D. Long, designed by Wilbur Firth. The Recorder registered Lot 3 to Long on November 25, 1931, five days after a separate English-design house advertisement. An Enquirer photograph caption on November 6, 1932 names Long as builder and says he completed the house for C. Adamos of Jergens.[10] [7] [6] [11]",
     "notes": [
       "The credits are readable in newspaper search-image excerpts. The approval is not a building permit or completion date, and the 1932 publication date is not a precise construction date. This is separate from the unnamed east-side 1930 bungalow and does not identify the architect of 1115 or the site of House 290.",
       "Verified Dec 2026: Architects Advisory Council Box 36?37 review card confirms Plan 2234-31 by Wilbur M. Firth; Hamilton County Recorder Torrens Certificate 3477 confirms Lot 3 of Beverly Hills Subdivision No. 2 registered to Harry D. Long on Nov 25, 1931 and transferred to W. J. & Martha D. Scheck on Sept 26, 1933."
     ],
-    "lat": 39.126373,
-    "lng": -84.422485,
-    "images": []
+    "lat": 39.12677,
+    "lng": -84.422654,
+    "images": [
+      {
+        "src": "photos/aac/1119-salisbury-aac.png",
+        "alt": "1931 Cincinnati Museum Center Architectural Advisory Council jury sheet for 1119 Salisbury Drive",
+        "caption": "1931 Architectural Advisory Council jury sheet (CMC Mss 651, Boxes 36?37) recording Wilbur M. Firth as architect of 1119 Salisbury Drive.",
+        "category": "document"
+      },
+      {
+        "src": "photos/auditor/wf-salisbury-1119.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 1119 Salisbury Dr",
+        "caption": "Hamilton County Auditor exterior photo ? 1119 Salisbury Dr (Parcel 001900040003, built 1931).",
+        "category": "county"
+      }
+    ]
   },
   {
     "id": "wf-salisbury-east-1930",
@@ -981,14 +1059,27 @@
     "planNumber": null,
     "copyrightId": null,
     "cost": "$6,000",
-    "meta": {},
+    "meta": {
+      "Auditor Parcel": "012900040023",
+      "Year Built (Auditor)": "1938",
+      "Living Area": "1,550 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$129,380"
+    },
     "summary": "Emanuel Cassinelli was both owner and contractor for the two-story frame house with asphalt roof. Wilbur Firth was architect; the stated estimate was $6,000.[4]",
     "notes": [
       "Included as an archival search lead, not a viewable plan set."
     ],
-    "lat": 39.181318,
-    "lng": -84.414372,
-    "images": []
+    "lat": 39.180953,
+    "lng": -84.414169,
+    "images": [
+      {
+        "src": "photos/auditor/wf-kennedy-6026.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 6026 Kennedy Ave",
+        "caption": "Hamilton County Auditor exterior photo ? 6026 Kennedy Ave (Parcel 012900040023, built 1938).",
+        "category": "county"
+      }
+    ]
   },
   {
     "id": "wf-cheviot-3443",
@@ -1008,14 +1099,27 @@
     "planNumber": null,
     "copyrightId": null,
     "cost": "$8,700",
-    "meta": {},
+    "meta": {
+      "Auditor Parcel": "021100710024",
+      "Year Built (Auditor)": "1929",
+      "Living Area": "2,164 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$164,460"
+    },
     "summary": "Nellie Baker was the owner, Joseph Baker the contractor, and Wilbur Firth the architect. The two-story brick house with asphalt-shingle roof was estimated at $8,700. The printed 3445 was Nellie’s address, not the construction site.[4]",
     "notes": [
       "Included as an archival search lead, not a viewable plan set."
     ],
-    "lat": 39.150552,
-    "lng": -84.606663,
-    "images": []
+    "lat": 39.150527,
+    "lng": -84.606855,
+    "images": [
+      {
+        "src": "photos/auditor/wf-cheviot-3443.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 3443 Cheviot Ave",
+        "caption": "Hamilton County Auditor exterior photo ? 3443 Cheviot Ave (Parcel 021100710024, built 1929).",
+        "category": "county"
+      }
+    ]
   },
   {
     "id": "wf-verne-4204",
@@ -1096,13 +1200,19 @@
     "planNumber": null,
     "copyrightId": null,
     "cost": null,
-    "meta": {},
+    "meta": {
+      "Auditor Parcel": "005600030016",
+      "Year Built (Auditor)": "1921",
+      "Living Area": "4,129 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$967,550"
+    },
     "summary": "The 1927 biography credits the brothers together with Richards’ Keys Crescent residence. The 1925 directory places him at 1859, and the county lists 1921 as the building year for that address. This places the subdivision developer in the brothers’ client circle before Salisbury was platted.[22] [23] [28]",
     "notes": [
       "The county year is not a dated architectural commission. Neither the directory nor the parcel record identifies an architect; the joint credit comes from the biography."
     ],
-    "lat": 39.128185,
-    "lng": -84.471551,
+    "lat": 39.128756,
+    "lng": -84.469505,
     "images": [
       {
         "src": "https://old.taylorchasewhite.com/wp-content/uploads/firth-richards-1927-excerpt-1.jpg",
@@ -1132,6 +1242,12 @@
         "src": "https://old.taylorchasewhite.com/wp-content/uploads/firth-exterior-0560003001600-4.jpg",
         "alt": "1859 Keys Crescent — county photo indexed 4/12/2015",
         "caption": "1859 Keys Crescent — county photo indexed 4/12/2015",
+        "category": "county"
+      },
+      {
+        "src": "photos/auditor/wf-richards-keys.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 1859 Keys Crescent None",
+        "caption": "Hamilton County Auditor exterior photo ? 1859 Keys Crescent None (Parcel 005600030016, built 1921).",
         "category": "county"
       }
     ]
@@ -1246,13 +1362,19 @@
     "planNumber": null,
     "copyrightId": null,
     "cost": null,
-    "meta": {},
+    "meta": {
+      "Auditor Parcel": "005100050083",
+      "Year Built (Auditor)": "1924",
+      "Living Area": "2,189 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$228,020"
+    },
     "summary": "The Eastwood National Register nomination specifically names Wilbur M. Firth as architect. It describes a stucco English Revival house with a prominent stone chimney, intersecting hipped and gabled roofs, and crescent-moon shutters. Its builder is not named in this entry.[36] [35]",
     "notes": [
       "This is a specific attribution in a later historical nomination, not a recovered signed drawing or contemporary construction contract. Photo 65 is on PDF page 173. No plan sheets for this house were found in the file."
     ],
-    "lat": 39.161961,
-    "lng": -84.411746,
+    "lat": 39.162175,
+    "lng": -84.411582,
     "images": [
       {
         "src": "https://old.taylorchasewhite.com/wp-content/uploads/firth-eastwood-photo-65-scaled.jpg",
@@ -1289,6 +1411,12 @@
         "alt": "4900 Madison Rd — county photo indexed 08/20/2021",
         "caption": "4900 Madison Rd — county photo indexed 08/20/2021",
         "category": "county"
+      },
+      {
+        "src": "photos/auditor/wf-madison-4900.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 4900 Madison Rd",
+        "caption": "Hamilton County Auditor exterior photo ? 4900 Madison Rd (Parcel 005100050083, built 1924).",
+        "category": "county"
       }
     ]
   },
@@ -1310,13 +1438,19 @@
     "planNumber": null,
     "copyrightId": null,
     "cost": null,
-    "meta": {},
+    "meta": {
+      "Auditor Parcel": "005100050129",
+      "Year Built (Auditor)": "1940",
+      "Living Area": "1,772 sq ft",
+      "Stories": "1.5",
+      "Auditor Value": "$335,000"
+    },
     "summary": "The nomination explicitly pairs architect Lee P. Firth with builder George J. Dell for this house. It describes yellow-toned brick and decorative stone quoins. This is a related-practice lead through Wilbur's brother, not a Wilbur M. Firth attribution.[37] [22]",
     "notes": [
       "Section 7 page 7 jointly identifies the two 1949 houses. Photo 35 is on PDF page 119. A builder shared with Lee is not evidence that Dell built any particular Wilbur or Salisbury house. No working plans for this house were recovered."
     ],
-    "lat": 39.163741,
-    "lng": -84.410696,
+    "lat": 39.163733,
+    "lng": -84.410569,
     "images": [
       {
         "src": "https://old.taylorchasewhite.com/wp-content/uploads/firth-eastwood-photo-35-scaled.jpg",
@@ -1353,6 +1487,12 @@
         "alt": "5068 W Eastwood Cr — county photo indexed 08/20/2021",
         "caption": "5068 W Eastwood Cr — county photo indexed 08/20/2021",
         "category": "county"
+      },
+      {
+        "src": "photos/auditor/wf-eastwood-5068.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 5068 W Eastwood Cr",
+        "caption": "Hamilton County Auditor exterior photo ? 5068 W Eastwood Cr (Parcel 005100050129, built 1940).",
+        "category": "county"
       }
     ]
   },
@@ -1374,13 +1514,19 @@
     "planNumber": null,
     "copyrightId": null,
     "cost": null,
-    "meta": {},
+    "meta": {
+      "Auditor Parcel": "005100050100",
+      "Year Built (Auditor)": "1949",
+      "Living Area": "1,327 sq ft",
+      "Stories": "1.0",
+      "Auditor Value": "$207,700"
+    },
     "summary": "The nomination explicitly pairs architect Lee P. Firth with builder George J. Dell for this house. It describes yellow-toned brick and decorative stone quoins. This is a related-practice lead through Wilbur's brother, not a Wilbur M. Firth attribution.[37] [22]",
     "notes": [
       "Section 7 page 7 jointly identifies the two 1949 houses. Photo 38 is on PDF page 125. A builder shared with Lee is not evidence that Dell built any particular Wilbur or Salisbury house. No working plans for this house were recovered."
     ],
-    "lat": 39.163996,
-    "lng": -84.410622,
+    "lat": 39.164254,
+    "lng": -84.410756,
     "images": [
       {
         "src": "https://old.taylorchasewhite.com/wp-content/uploads/firth-eastwood-photo-38-scaled.jpg",
@@ -1416,6 +1562,12 @@
         "src": "https://old.taylorchasewhite.com/wp-content/uploads/firth-exterior-0510005010000-5.jpg",
         "alt": "5081 W Eastwood Cr — county photo indexed 08/20/2021",
         "caption": "5081 W Eastwood Cr — county photo indexed 08/20/2021",
+        "category": "county"
+      },
+      {
+        "src": "photos/auditor/wf-eastwood-5081.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 5081 W Eastwood Cr",
+        "caption": "Hamilton County Auditor exterior photo ? 5081 W Eastwood Cr (Parcel 005100050100, built 1949).",
         "category": "county"
       }
     ]
@@ -1489,6 +1641,891 @@
         "alt": "Cincinnati Post, April 5, 1912, p. 14: W. M. Firth Realty Co., 87 Perin Bldg.",
         "caption": "Earlier practice: Cincinnati Post, April 5, 1912, p. 14 ? W. M. Firth Realty Co., 87 Perin Bldg.",
         "category": "document"
+      }
+    ]
+  },
+  {
+    "id": "wf-michigan-3710",
+    "title": "3710 Michigan Avenue: early Oakley/Hyde Park residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1916,
+    "decade": "1910s",
+    "dateLabel": "Nov 11, 1916 / May 19, 1917",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "Early residential commission",
+    "neighborhood": "Hyde Park",
+    "address": "3710 Michigan Ave, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (004000040212).",
+    "builder": "Unknown",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": "$4,000",
+    "meta": {
+      "Source": "The Labor Advocate, Nov 11, 1916 p.22 & May 19, 1917 p.32",
+      "Permit Cost": "$4,000",
+      "Auditor Parcel": "004000040212",
+      "Year Built (Auditor)": "1917",
+      "Living Area": "1,255 sq ft",
+      "Stories": "1.75",
+      "Auditor Value": "$270,330"
+    },
+    "summary": "Early residential permit designed by W. M. Firth during his initial Oakley/Hyde Park practice.",
+    "notes": [
+      "Documented in The Labor Advocate, Nov 11, 1916 p.22 & May 19, 1917 p.32.",
+      "Hamilton County Auditor records confirm parcel 004000040212 at 3710 Michigan Ave (year built: 1917, 1255.0 sq ft)."
+    ],
+    "lat": 39.145472,
+    "lng": -84.440872,
+    "images": [
+      {
+        "src": "photos/auditor/wf-michigan-3710.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 3710 Michigan Ave",
+        "caption": "Hamilton County Auditor exterior photo ? 3710 Michigan Ave (Parcel 004000040212, built 1917).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-kennedy-6030",
+    "title": "6030 Kennedy Avenue: shingle bungalow",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1927,
+    "decade": "1920s",
+    "dateLabel": "Dec 25, 1927",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "Shingle bungalow",
+    "neighborhood": "Kennedy Heights",
+    "address": "6030 Kennedy Ave, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (012900040028).",
+    "builder": "Oakley Bank Bldg. contractor",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": null,
+    "meta": {
+      "Source": "Cincinnati Enquirer, Dec 25, 1927, p. 26",
+      "Auditor Parcel": "012900040028",
+      "Year Built (Auditor)": "1928",
+      "Living Area": "816 sq ft",
+      "Stories": "1.0",
+      "Auditor Value": "$85,440"
+    },
+    "summary": "Shingle bungalow with asphalt shingle roof at 6030 Kennedy Avenue, directly adjacent to Firth's 6026 Kennedy Avenue Cassinelli commission.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, Dec 25, 1927, p. 26.",
+      "Hamilton County Auditor records confirm parcel 012900040028 at 6030 Kennedy Ave (year built: 1928, 816.0 sq ft)."
+    ],
+    "lat": 39.181073,
+    "lng": -84.414151,
+    "images": [
+      {
+        "src": "photos/auditor/wf-kennedy-6030.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 6030 Kennedy Ave",
+        "caption": "Hamilton County Auditor exterior photo ? 6030 Kennedy Ave (Parcel 012900040028, built 1928).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-brotherton-3240",
+    "title": "3240 Brotherton Road: multi-family building",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1927,
+    "decade": "1920s",
+    "dateLabel": "Jul 24, 1927",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "Multi-family residential",
+    "neighborhood": "Oakley",
+    "address": "3240 Brotherton Rd, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (005000040076).",
+    "builder": "Unknown",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": "$18,000",
+    "meta": {
+      "Source": "Cincinnati Enquirer, Jul 24, 1927, p. 38",
+      "Permit Cost": "$18,000",
+      "Auditor Parcel": "005000040076",
+      "Auditor Value": "$126,570"
+    },
+    "summary": "$18,000 multi-family residential building on Brotherton Road in Oakley designed by Wilbur Firth.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, Jul 24, 1927, p. 38.",
+      "Hamilton County Auditor records confirm parcel 005000040076 at 3240 Brotherton Rd (year built: unlisted, n/a sq ft)."
+    ],
+    "lat": 39.15422,
+    "lng": -84.426047,
+    "images": [
+      {
+        "src": "photos/auditor/wf-brotherton-3240.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 3240 Brotherton Rd",
+        "caption": "Hamilton County Auditor exterior photo ? 3240 Brotherton Rd (Parcel 005000040076, built n/a).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-meyer-3340",
+    "title": "3340 Meyer Place: stucco bungalow",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1927,
+    "decade": "1920s",
+    "dateLabel": "Nov 20, 1927",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "Stucco bungalow",
+    "neighborhood": "Westwood",
+    "address": "3340 Meyer Pl, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (020900030105).",
+    "builder": "Obermeyer & Son",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": null,
+    "meta": {
+      "Source": "Cincinnati Enquirer, Nov 20, 1927, p. 50",
+      "Auditor Parcel": "020900030105",
+      "Year Built (Auditor)": "1928",
+      "Living Area": "1,930 sq ft",
+      "Stories": "1.0",
+      "Auditor Value": "$158,950"
+    },
+    "summary": "Stucco bungalow with asphalt shingle roof at 3340 Meyer Place in Westwood, paired next door with 3344 Meyer Place.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, Nov 20, 1927, p. 50.",
+      "Hamilton County Auditor records confirm parcel 020900030105 at 3340 Meyer Pl (year built: 1928, 1930.0 sq ft)."
+    ],
+    "lat": 39.147458,
+    "lng": -84.590843,
+    "images": [
+      {
+        "src": "photos/auditor/wf-meyer-3340.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 3340 Meyer Pl",
+        "caption": "Hamilton County Auditor exterior photo ? 3340 Meyer Pl (Parcel 020900030105, built 1928).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-meyer-3344",
+    "title": "3344 Meyer Place residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1927,
+    "decade": "1920s",
+    "dateLabel": "Nov 6, 1927",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "Westwood residential",
+    "neighborhood": "Westwood",
+    "address": "3344 Meyer Pl, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (020900030100).",
+    "builder": "James H. Rickard",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": null,
+    "meta": {
+      "Source": "Cincinnati Enquirer, Nov 6, 1927, p. 53",
+      "Auditor Parcel": "020900030100",
+      "Year Built (Auditor)": "1929",
+      "Living Area": "1,581 sq ft",
+      "Stories": "1.0",
+      "Auditor Value": "$125,000"
+    },
+    "summary": "Westwood residence at 3344 Meyer Place designed by W. M. Firth, built two weeks before neighboring 3340 Meyer Place.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, Nov 6, 1927, p. 53.",
+      "Hamilton County Auditor records confirm parcel 020900030100 at 3344 Meyer Pl (year built: 1929, 1581.0 sq ft)."
+    ],
+    "lat": 39.147596,
+    "lng": -84.590794,
+    "images": [
+      {
+        "src": "photos/auditor/wf-meyer-3344.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 3344 Meyer Pl",
+        "caption": "Hamilton County Auditor exterior photo ? 3344 Meyer Pl (Parcel 020900030100, built 1929).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-rosemont-1032",
+    "title": "1032 Rosemont Avenue residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1928,
+    "decade": "1920s",
+    "dateLabel": "Apr 1, 1928",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "Price Hill residential pair",
+    "neighborhood": "West Price Hill",
+    "address": "1032 Rosemont Ave, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (017900750471).",
+    "builder": "Unknown",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": null,
+    "meta": {
+      "Source": "Cincinnati Enquirer, Apr 1, 1928, p. 51",
+      "Auditor Parcel": "017900750471",
+      "Year Built (Auditor)": "1928",
+      "Living Area": "2,224 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$142,990"
+    },
+    "summary": "One of a pair of W. M. Firth houses (1032-1036 Rosemont Avenue) permitted together in Price Hill.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, Apr 1, 1928, p. 51.",
+      "Hamilton County Auditor records confirm parcel 017900750471 at 1032 Rosemont Ave (year built: 1928, 2224.0 sq ft)."
+    ],
+    "lat": 39.111261,
+    "lng": -84.582973,
+    "images": [
+      {
+        "src": "photos/auditor/wf-rosemont-1032.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 1032 Rosemont Ave",
+        "caption": "Hamilton County Auditor exterior photo ? 1032 Rosemont Ave (Parcel 017900750471, built 1928).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-rosemont-1036",
+    "title": "1036 Rosemont Avenue residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1928,
+    "decade": "1920s",
+    "dateLabel": "Apr 1, 1928",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "Price Hill residential pair",
+    "neighborhood": "West Price Hill",
+    "address": "1036 Rosemont Ave, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (017900750469).",
+    "builder": "Unknown",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": null,
+    "meta": {
+      "Source": "Cincinnati Enquirer, Apr 1, 1928, p. 51",
+      "Auditor Parcel": "017900750469",
+      "Year Built (Auditor)": "1928",
+      "Living Area": "2,237 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$139,060"
+    },
+    "summary": "Companion house to 1032 Rosemont Avenue, designed by W. M. Firth in Price Hill.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, Apr 1, 1928, p. 51.",
+      "Hamilton County Auditor records confirm parcel 017900750469 at 1036 Rosemont Ave (year built: 1928, 2237.0 sq ft)."
+    ],
+    "lat": 39.111365,
+    "lng": -84.582935,
+    "images": [
+      {
+        "src": "photos/auditor/wf-rosemont-1036.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 1036 Rosemont Ave",
+        "caption": "Hamilton County Auditor exterior photo ? 1036 Rosemont Ave (Parcel 017900750469, built 1928).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-verne-4215",
+    "title": "4215 Verne Avenue: Oakley residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1928,
+    "decade": "1920s",
+    "dateLabel": "Aug 5, 1928",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "Oakley residential",
+    "neighborhood": "Oakley",
+    "address": "4215 Verne Ave, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (005000010075).",
+    "builder": "Unknown",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": null,
+    "meta": {
+      "Source": "Cincinnati Enquirer, Aug 5, 1928, p. 66",
+      "Auditor Parcel": "005000010075",
+      "Year Built (Auditor)": "1928",
+      "Living Area": "1,934 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$269,870"
+    },
+    "summary": "Oakley residence at 4215 Verne Avenue by W. M. Firth, on the same block as Firth's 4204 Verne Avenue Paul Cook bungalow.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, Aug 5, 1928, p. 66.",
+      "Hamilton County Auditor records confirm parcel 005000010075 at 4215 Verne Ave (year built: 1928, 1934.0 sq ft)."
+    ],
+    "lat": 39.15402,
+    "lng": -84.432339,
+    "images": [
+      {
+        "src": "photos/auditor/wf-verne-4215.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 4215 Verne Ave",
+        "caption": "Hamilton County Auditor exterior photo ? 4215 Verne Ave (Parcel 005000010075, built 1928).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-millrich-3429",
+    "title": "3429 Millrich Avenue residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1928,
+    "decade": "1920s",
+    "dateLabel": "Dec 16, 1928",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "Westwood bungalow",
+    "neighborhood": "Westwood",
+    "address": "3429 Millrich Ave, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (020900030133).",
+    "builder": "Unknown",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": "$5,000",
+    "meta": {
+      "Source": "Cincinnati Enquirer, Dec 16, 1928, p. 54",
+      "Permit Cost": "$5,000",
+      "Auditor Parcel": "020900030133",
+      "Year Built (Auditor)": "1930",
+      "Living Area": "1,500 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$113,480"
+    },
+    "summary": "$5,000 Westwood residence at 3429 Millrich Avenue designed by W. M. Firth.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, Dec 16, 1928, p. 54.",
+      "Hamilton County Auditor records confirm parcel 020900030133 at 3429 Millrich Ave (year built: 1930, 1500.0 sq ft)."
+    ],
+    "lat": 39.150183,
+    "lng": -84.586474,
+    "images": [
+      {
+        "src": "photos/auditor/wf-millrich-3429.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 3429 Millrich Ave",
+        "caption": "Hamilton County Auditor exterior photo ? 3429 Millrich Ave (Parcel 020900030133, built 1930).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-glengate-5759",
+    "title": "5759 Glengate Lane residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1928,
+    "decade": "1920s",
+    "dateLabel": "Dec 16, 1928",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "Pleasant Ridge residential",
+    "neighborhood": "Pleasant Ridge",
+    "address": "5759 Glengate Ln, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (012100010261).",
+    "builder": "Unknown",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": "$6,500",
+    "meta": {
+      "Source": "Cincinnati Enquirer, Dec 16, 1928, p. 54",
+      "Permit Cost": "$6,500",
+      "Auditor Parcel": "012100010261",
+      "Year Built (Auditor)": "1929",
+      "Living Area": "1,764 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$256,570"
+    },
+    "summary": "$6,500 Pleasant Ridge residence with shingle roof at 5759 Glengate Lane designed by W. M. Firth.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, Dec 16, 1928, p. 54.",
+      "Hamilton County Auditor records confirm parcel 012100010261 at 5759 Glengate Ln (year built: 1929, 1764.0 sq ft)."
+    ],
+    "lat": 39.178104,
+    "lng": -84.434515,
+    "images": [
+      {
+        "src": "photos/auditor/wf-glengate-5759.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 5759 Glengate Ln",
+        "caption": "Hamilton County Auditor exterior photo ? 5759 Glengate Ln (Parcel 012100010261, built 1929).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-berkley-1733",
+    "title": "1733 Berkley Avenue residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1928,
+    "decade": "1920s",
+    "dateLabel": "Jan 8, 1928",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "Bond Hill residential",
+    "neighborhood": "Bond Hill",
+    "address": "1733 Berkley Ave, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (013100070150).",
+    "builder": "Unknown",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": null,
+    "meta": {
+      "Source": "Cincinnati Enquirer, Jan 8, 1928, p. 40",
+      "Auditor Parcel": "013100070150",
+      "Year Built (Auditor)": "1930",
+      "Living Area": "1,832 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$250,000"
+    },
+    "summary": "Bond Hill residence with asphalt shingle roof at 1733 Berkley Avenue designed by W. M. Firth.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, Jan 8, 1928, p. 40.",
+      "Hamilton County Auditor records confirm parcel 013100070150 at 1733 Berkley Ave (year built: 1930, 1832.0 sq ft)."
+    ],
+    "lat": 39.171843,
+    "lng": -84.466327,
+    "images": [
+      {
+        "src": "photos/auditor/wf-berkley-1733.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 1733 Berkley Ave",
+        "caption": "Hamilton County Auditor exterior photo ? 1733 Berkley Ave (Parcel 013100070150, built 1930).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-beverly-hills-1103",
+    "title": "1103 Beverly Hills Drive: Mt. Lookout Tudor",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1928,
+    "decade": "1920s",
+    "dateLabel": "Jan 8, 1928",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "English Tudor Revival",
+    "neighborhood": "Mt. Lookout",
+    "address": "1103 Beverly Hill Dr, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (001900030030).",
+    "builder": "Beverly Hills Subdivision No. 1",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": "$12,000",
+    "meta": {
+      "Source": "Cincinnati Enquirer, Jan 8, 1928, p. 40",
+      "Permit Cost": "$12,000",
+      "Auditor Parcel": "001900030030",
+      "Year Built (Auditor)": "1928",
+      "Living Area": "2,737 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$559,860"
+    },
+    "summary": "$12,000 Beverly Hills Subdivision No. 1 residence designed by W. M. Firth, directly adjacent to the Salisbury Drive corridor.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, Jan 8, 1928, p. 40.",
+      "Hamilton County Auditor records confirm parcel 001900030030 at 1103 Beverly Hill Dr (year built: 1928, 2737.0 sq ft)."
+    ],
+    "lat": 39.126443,
+    "lng": -84.420036,
+    "images": [
+      {
+        "src": "photos/auditor/wf-beverly-hills-1103.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 1103 Beverly Hill Dr",
+        "caption": "Hamilton County Auditor exterior photo ? 1103 Beverly Hill Dr (Parcel 001900030030, built 1928).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-considine-476",
+    "title": "476 Considine Avenue: St. Louis flat",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1928,
+    "decade": "1920s",
+    "dateLabel": "Oct 7, 1928",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "St. Louis flat (two-family)",
+    "neighborhood": "East Price Hill",
+    "address": "476 Considine Ave, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (017700350106).",
+    "builder": "Unknown",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": null,
+    "meta": {
+      "Source": "Cincinnati Enquirer, Oct 7, 1928, p. 78",
+      "Auditor Parcel": "017700350106",
+      "Year Built (Auditor)": "1929",
+      "Living Area": "2,225 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$111,980"
+    },
+    "summary": "St. Louis flat with asphalt shingle roof at 476 Considine Avenue in East Price Hill designed by W. M. Firth.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, Oct 7, 1928, p. 78.",
+      "Hamilton County Auditor records confirm parcel 017700350106 at 476 Considine Ave (year built: 1929, 2225.0 sq ft)."
+    ],
+    "lat": 39.10033,
+    "lng": -84.563746,
+    "images": [
+      {
+        "src": "photos/auditor/wf-considine-476.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 476 Considine Ave",
+        "caption": "Hamilton County Auditor exterior photo ? 476 Considine Ave (Parcel 017700350106, built 1929).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-garden-1859",
+    "title": "1859 Garden Lane / Place: E. Cassinelli residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1930,
+    "decade": "1930s",
+    "dateLabel": "Nov 14, 1930",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "AAC Class 3 Approved residence",
+    "neighborhood": "Bond Hill / Roselawn",
+    "address": "1859 Garden Ln, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (011900020336).",
+    "builder": "Emanuel Cassinelli",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": null,
+    "meta": {
+      "Source": "Cincinnati Enquirer, Nov 14, 1930, p. 24",
+      "Auditor Parcel": "011900020336",
+      "Year Built (Auditor)": "1931",
+      "Living Area": "1,311 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$115,950"
+    },
+    "summary": "Residence at 1859 Garden Place for Emanuel Cassinelli, designed by Wilbur Firth and approved Class 3 by the Architectural Advisory Council.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, Nov 14, 1930, p. 24.",
+      "Hamilton County Auditor records confirm parcel 011900020336 at 1859 Garden Ln (year built: 1931, 1311.0 sq ft)."
+    ],
+    "lat": 39.175297,
+    "lng": -84.462669,
+    "images": [
+      {
+        "src": "photos/auditor/wf-garden-1859.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 1859 Garden Ln",
+        "caption": "Hamilton County Auditor exterior photo ? 1859 Garden Ln (Parcel 011900020336, built 1931).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-wilaray-1948",
+    "title": "1948 Wilaray Terrace: Fred Meyer residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1930,
+    "decade": "1930s",
+    "dateLabel": "Oct 24, 1930",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "AAC-reviewed residence",
+    "neighborhood": "Mt. Washington",
+    "address": "1948 Wilaray Te, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (000100030178).",
+    "builder": "Fred Meyer",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": null,
+    "meta": {
+      "Source": "Cincinnati Enquirer, Oct 24, 1930, p. 28",
+      "Auditor Parcel": "000100030178",
+      "Year Built (Auditor)": "1930",
+      "Living Area": "2,242 sq ft",
+      "Stories": "1.5",
+      "Auditor Value": "$329,090"
+    },
+    "summary": "Mt. Washington residence at 1948 Wilaray Terrace for Fred Meyer, Wilbur Firth architect.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, Oct 24, 1930, p. 28.",
+      "Hamilton County Auditor records confirm parcel 000100030178 at 1948 Wilaray Te (year built: 1930, 2242.0 sq ft)."
+    ],
+    "lat": 39.090513,
+    "lng": -84.382984,
+    "images": [
+      {
+        "src": "photos/auditor/wf-wilaray-1948.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 1948 Wilaray Te",
+        "caption": "Hamilton County Auditor exterior photo ? 1948 Wilaray Te (Parcel 000100030178, built 1930).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-egan-hills-1022",
+    "title": "1022 Egan Hills Drive: Lang residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1931,
+    "decade": "1930s",
+    "dateLabel": "May 1, 1931",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "AAC Approved residence",
+    "neighborhood": "Bond Hill / Paddock Hills",
+    "address": "1022 Egan Hills Dr, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (011100060024).",
+    "builder": "Lang",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": null,
+    "meta": {
+      "Source": "Cincinnati Enquirer, May 1, 1931, p. 28; Times-Star p. 12",
+      "Auditor Parcel": "011100060024",
+      "Year Built (Auditor)": "1932",
+      "Living Area": "1,813 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$189,130"
+    },
+    "summary": "Residence at 1022 Egan Hills Drive for Lang, designed by Wilbur Firth and approved by the Architectural Advisory Council.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, May 1, 1931, p. 28; Times-Star p. 12.",
+      "Hamilton County Auditor records confirm parcel 011100060024 at 1022 Egan Hills Dr (year built: 1932, 1813.0 sq ft)."
+    ],
+    "lat": 39.164434,
+    "lng": -84.480776,
+    "images": [
+      {
+        "src": "photos/auditor/wf-egan-hills-1022.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 1022 Egan Hills Dr",
+        "caption": "Hamilton County Auditor exterior photo ? 1022 Egan Hills Dr (Parcel 011100060024, built 1932).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-victoria-3147",
+    "title": "3147 Victoria Boulevard: W. E. Maddux residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1931,
+    "decade": "1930s",
+    "dateLabel": "May 1, 1931",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "AAC Approved Hyde Park residence",
+    "neighborhood": "Hyde Park",
+    "address": "3147 Victoria Ave, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (00390A060043).",
+    "builder": "W. E. Maddux",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": null,
+    "meta": {
+      "Source": "Cincinnati Enquirer, May 1, 1931, p. 28; Times-Star p. 12",
+      "Auditor Parcel": "00390A060043",
+      "Year Built (Auditor)": "1931",
+      "Living Area": "3,036 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$1,054,740"
+    },
+    "summary": "Hyde Park residence at 3147 Victoria Boulevard for W. E. Maddux, designed by Wilbur Firth and approved by the Architectural Advisory Council.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, May 1, 1931, p. 28; Times-Star p. 12.",
+      "Hamilton County Auditor records confirm parcel 00390A060043 at 3147 Victoria Ave (year built: 1931, 3036.0 sq ft)."
+    ],
+    "lat": 39.141739,
+    "lng": -84.426771,
+    "images": [
+      {
+        "src": "photos/auditor/wf-victoria-3147.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 3147 Victoria Ave",
+        "caption": "Hamilton County Auditor exterior photo ? 3147 Victoria Ave (Parcel 00390A060043, built 1931).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-avon-1338",
+    "title": "1338 Avon Drive: Avondale residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1931,
+    "decade": "1930s",
+    "dateLabel": "Dec 12, 1931",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "Single-family brick",
+    "neighborhood": "Avondale / Bond Hill",
+    "address": "1338 Avon Dr, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (011600020178).",
+    "builder": "Unknown",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": "$7,000",
+    "meta": {
+      "Source": "Cincinnati Times-Star, Dec 12, 1931, p. 2",
+      "Permit Cost": "$7,000",
+      "Auditor Parcel": "011600020178",
+      "Year Built (Auditor)": "1932",
+      "Living Area": "1,713 sq ft",
+      "Stories": "1.0",
+      "Auditor Value": "$158,360"
+    },
+    "summary": "$7,000 Avondale residence at 1338 Avon Drive designed by Wilbur Firth.",
+    "notes": [
+      "Documented in Cincinnati Times-Star, Dec 12, 1931, p. 2.",
+      "Hamilton County Auditor records confirm parcel 011600020178 at 1338 Avon Dr (year built: 1932, 1713.0 sq ft)."
+    ],
+    "lat": 39.165371,
+    "lng": -84.473584,
+    "images": [
+      {
+        "src": "photos/auditor/wf-avon-1338.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 1338 Avon Dr",
+        "caption": "Hamilton County Auditor exterior photo ? 1338 Avon Dr (Parcel 011600020178, built 1932).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-beech-view-6232",
+    "title": "6232 Beech View Circle residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1931,
+    "decade": "1930s",
+    "dateLabel": "Apr 24, 1931",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "AAC Approved residence",
+    "neighborhood": "Pleasant Ridge",
+    "address": "6232 Beech View Cr, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (012800040062).",
+    "builder": "Unknown",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": null,
+    "meta": {
+      "Source": "Cincinnati Times-Star, Apr 24, 1931, p. 20",
+      "Auditor Parcel": "012800040062",
+      "Year Built (Auditor)": "1931",
+      "Living Area": "2,236 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$293,050"
+    },
+    "summary": "Pleasant Ridge residence at 6232 Beech View Circle designed by Wilbur Firth and approved by the Architectural Advisory Council.",
+    "notes": [
+      "Documented in Cincinnati Times-Star, Apr 24, 1931, p. 20.",
+      "Hamilton County Auditor records confirm parcel 012800040062 at 6232 Beech View Cr (year built: 1931, 2236.0 sq ft)."
+    ],
+    "lat": 39.185754,
+    "lng": -84.417488,
+    "images": [
+      {
+        "src": "photos/auditor/wf-beech-view-6232.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 6232 Beech View Cr",
+        "caption": "Hamilton County Auditor exterior photo ? 6232 Beech View Cr (Parcel 012800040062, built 1931).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-elkton-1506",
+    "title": "1506 Elkton Place: Dixon & Wyckoff residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1932,
+    "decade": "1930s",
+    "dateLabel": "May 6, 1932",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "AAC Approved residence",
+    "neighborhood": "College Hill",
+    "address": "1506 Elkton Pl, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (023300030155).",
+    "builder": "Dixon & Wyckoff",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": null,
+    "meta": {
+      "Source": "Cincinnati Enquirer, May 6, 1932, p. 21; Times-Star p. 26",
+      "Auditor Parcel": "023300030155",
+      "Year Built (Auditor)": "1932",
+      "Living Area": "1,340 sq ft",
+      "Stories": "1.0",
+      "Auditor Value": "$117,510"
+    },
+    "summary": "College Hill residence at 1506 Elkton Place for Dixon & Wyckoff, designed by Wilbur Firth and approved by the Architectural Advisory Council.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, May 6, 1932, p. 21; Times-Star p. 26.",
+      "Hamilton County Auditor records confirm parcel 023300030155 at 1506 Elkton Pl (year built: 1932, 1340.0 sq ft)."
+    ],
+    "lat": 39.201916,
+    "lng": -84.544726,
+    "images": [
+      {
+        "src": "photos/auditor/wf-elkton-1506.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 1506 Elkton Pl",
+        "caption": "Hamilton County Auditor exterior photo ? 1506 Elkton Pl (Parcel 023300030155, built 1932).",
+        "category": "county"
+      }
+    ]
+  },
+  {
+    "id": "wf-isabella-3778",
+    "title": "3778 Isabella Avenue: Wilbur M. Firth's Personal Residence",
+    "kind": "commission",
+    "hasDrawing": false,
+    "year": 1925,
+    "decade": "1920s",
+    "dateLabel": "1920s?1946",
+    "statusLabel": "Verified Parcel & Auditor Photo",
+    "style": "Architect's own residence & studio",
+    "neighborhood": "Oakley",
+    "address": "3778 Isabella Ave, Cincinnati, OH",
+    "locationNote": "Parcel centroid from Hamilton County CAGIS (003900050048).",
+    "builder": "Wilbur M. Firth",
+    "client": null,
+    "planNumber": null,
+    "copyrightId": null,
+    "cost": null,
+    "meta": {
+      "Source": "Cincinnati Enquirer, Feb 19, 1946, p. 19; Times-Star, Oct 13, 1939, p. 20",
+      "Auditor Parcel": "003900050048",
+      "Year Built (Auditor)": "1921",
+      "Living Area": "1,514 sq ft",
+      "Stories": "2.0",
+      "Auditor Value": "$440,000"
+    },
+    "summary": "Wilbur M. and Bertha Firth's longtime personal residence in Oakley, also used as his architectural office address (Phone ME 3510) in the late 1930s.",
+    "notes": [
+      "Documented in Cincinnati Enquirer, Feb 19, 1946, p. 19; Times-Star, Oct 13, 1939, p. 20.",
+      "Hamilton County Auditor records confirm parcel 003900050048 at 3778 Isabella Ave (year built: 1921, 1514.0 sq ft)."
+    ],
+    "lat": 39.146939,
+    "lng": -84.432272,
+    "images": [
+      {
+        "src": "photos/auditor/wf-isabella-3778.jpg",
+        "alt": "Hamilton County Auditor exterior photograph of 3778 Isabella Ave",
+        "caption": "Hamilton County Auditor exterior photo ? 3778 Isabella Ave (Parcel 003900050048, built 1921).",
+        "category": "county"
       }
     ]
   }

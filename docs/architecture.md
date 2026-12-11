@@ -22,12 +22,18 @@ flowchart LR
 
     subgraph WordPress["WordPress Blog (old.taylorchasewhite.com)"]
         Post[Post 174073<br/>Wilbur M. Firth Archive]
-        Media[WP Media Library<br/>85+ Archival Scans & County Photos]
+        Media[WP Media Library + Local Static Photos<br/>121 Archival Scans & 33 Auditor Photos]
         W1[iframe: ?embed=1&mode=drawings]
         W2[iframe: ?embed=1&mode=map]
         W3[iframe: ?embed=1&mode=explorer]
         W4[iframe: ?embed=1&mode=timeline]
         Post --> W1 & W2 & W3 & W4
+    end
+
+    subgraph CAGIS["Hamilton County Open Data (Enrichment Pipeline)"]
+        ArcGIS[CAGIS AuditorParcelInformation<br/>Layers 15 & 17]
+        Wedge[wedge.hcauditor.org<br/>Official Exterior Photos]
+        ArcGIS --> Wedge
     end
 
     Main -->|Auto Deploy| Pages
