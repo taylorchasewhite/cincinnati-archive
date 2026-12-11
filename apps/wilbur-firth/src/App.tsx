@@ -18,6 +18,9 @@ import { LightboxModal } from './components/LightboxModal';
 
 const WORKS = worksData as FirthWork[];
 const CORPUS = corpusData as CorpusRecord[];
+const THEME_STORAGE_KEY = 'tcw-site-mode';
+
+type SiteMode = 'modern' | 'vintage';
 
 const MODE_META: Record<ViewMode, { label: string; embedHeading: string }> = {
   drawings: {
@@ -38,19 +41,42 @@ const MODE_META: Record<ViewMode, { label: string; embedHeading: string }> = {
   },
 };
 
-function parseInitialParams(): { isEmbed: boolean; mode: ViewMode; embedId: string } {
+function parseInitialParams(): {
+  isEmbed: boolean;
+  mode: ViewMode;
+  embedId: string;
+  siteMode: SiteMode;
+} {
   const params = new URLSearchParams(window.location.search);
   const isEmbed = params.get('embed') === '1' || params.get('embed') === 'true';
   const rawMode = params.get('mode') as ViewMode | null;
   const mode: ViewMode =
     rawMode && rawMode in MODE_META ? rawMode : 'drawings';
   const embedId = params.get('embedId') || `wf-${mode}`;
-  return { isEmbed, mode, embedId };
+
+  const rawTheme = params.get('theme') || params.get('siteMode');
+  let siteMode: SiteMode = 'modern';
+  if (rawTheme === 'vintage' || rawTheme === 'modern') {
+    siteMode = rawTheme;
+  } else if (!isEmbed) {
+    try {
+      const saved = window.localStorage.getItem(THEME_STORAGE_KEY);
+      if (saved === 'vintage' || saved === 'modern') {
+        siteMode = saved;
+      }
+    } catch {
+      /* ignore storage errors */
+    }
+  }
+
+  return { isEmbed, mode, embedId, siteMode };
 }
 
 export default function App() {
-  const [{ isEmbed, mode: initialMode, embedId }] = useState(parseInitialParams);
+  const [{ isEmbed, mode: initialMode, embedId, siteMode: initialSiteMode }] =
+    useState(parseInitialParams);
   const [mode, setMode] = useState<ViewMode>(initialMode);
+  const [siteMode, setSiteMode] = useState<SiteMode>(initialSiteMode);
   const [selectedWork, setSelectedWork] = useState<FirthWork | null>(null);
   const [lightbox, setLightbox] = useState<{
     images: WorkImage[];
@@ -59,6 +85,36 @@ export default function App() {
   } | null>(null);
 
   const shellRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-mode', siteMode);
+  }, [siteMode]);
+
+  useEffect(() => {
+    const onMessage = (event: MessageEvent) => {
+      if (
+        event.data?.type === 'tcw:theme-mode' &&
+        (event.data.mode === 'modern' || event.data.mode === 'vintage')
+      ) {
+        setSiteMode(event.data.mode);
+      }
+    };
+    window.addEventListener('message', onMessage);
+    if (isEmbed && window.parent !== window) {
+      window.parent.postMessage({ type: 'tcw:request-theme-mode' }, '*');
+    }
+    return () => window.removeEventListener('message', onMessage);
+  }, [isEmbed]);
+
+  const toggleSiteMode = () => {
+    const next: SiteMode = siteMode === 'modern' ? 'vintage' : 'modern';
+    setSiteMode(next);
+    try {
+      window.localStorage.setItem(THEME_STORAGE_KEY, next);
+    } catch {
+      /* ignore storage errors */
+    }
+  };
 
   useEffect(() => {
     if (!isEmbed) return;
@@ -202,6 +258,18 @@ export default function App() {
                 <BarChart3 size={15} /> Career Timeline
               </button>
             </div>
+            <button
+              type="button"
+              className="wf-btn wf-mode-toggle"
+              onClick={toggleSiteMode}
+              title={
+                siteMode === 'vintage'
+                  ? 'Switch to Modern UI'
+                  : 'Switch to Vintage 90s/2000s blog UI'
+              }
+            >
+              {siteMode === 'vintage' ? 'Modern UI' : 'Vintage UI'}
+            </button>
           </nav>
 
           <main>{renderActiveView()}</main>

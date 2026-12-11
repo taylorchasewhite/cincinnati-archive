@@ -842,3 +842,268 @@ body.is-embed {
   color: var(--brass);
   margin-bottom: 4px;
 }
+
+/* ==========================================================================
+   VINTAGE MODE — pared-down 90s/2000s blog UI matching taylorchasewhite.com
+   Activated via <html data-mode="vintage"> (standalone toggle or host blog
+   postMessage sync).
+   ========================================================================== */
+
+html[data-mode="vintage"] {
+  --paper: #fbfaf6;
+  --paper-alt: #f3efe4;
+  --card: #fbfaf6;
+  --ink: #1a1a1a;
+  --ink-muted: #555555;
+  --forest: #1a1a1a;
+  --forest-soft: #f3efe4;
+  --brass: #555555;
+  --brass-soft: #f3efe4;
+  --border: #c8c1ad;
+  --border-strong: #8a8270;
+  --radius: 0px;
+  --shadow: none;
+  --shadow-lg: none;
+  --font-serif: "Times New Roman", Times, Georgia, serif;
+  --font-sans: "Times New Roman", Times, Georgia, serif;
+  --font-mono: "Courier New", Courier, monospace;
+}
+
+html[data-mode="vintage"],
+html[data-mode="vintage"] body {
+  background: #fbfaf6;
+  color: #1a1a1a;
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: auto;
+}
+
+html[data-mode="vintage"] body.is-embed {
+  background: transparent;
+}
+
+/* Strip rounded corners, shadows, transitions, transforms, blur */
+html[data-mode="vintage"] *,
+html[data-mode="vintage"] *::before,
+html[data-mode="vintage"] *::after {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  transition: none !important;
+  animation: none !important;
+  backdrop-filter: none !important;
+}
+
+html[data-mode="vintage"] .wf-drawing-card:hover,
+html[data-mode="vintage"] .wf-catalog-card:hover,
+html[data-mode="vintage"] .wf-drawing-card:hover .wf-drawing-stage img {
+  transform: none !important;
+}
+
+/* Classic underlined hyperlinks */
+html[data-mode="vintage"] a {
+  color: #0000ee;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+html[data-mode="vintage"] a:visited {
+  color: #551a8b;
+}
+
+/* Header & stat pills */
+html[data-mode="vintage"] .wf-hero {
+  border-bottom: 2px solid #1a1a1a;
+  padding-bottom: 14px;
+}
+
+html[data-mode="vintage"] .wf-eyebrow {
+  color: #555555;
+  font-family: "Courier New", Courier, monospace;
+}
+
+html[data-mode="vintage"] .wf-hero h1 {
+  color: #1a1a1a;
+  font-size: 30px;
+}
+
+html[data-mode="vintage"] .wf-stat-pill {
+  background: transparent;
+  border: 1px dashed #c8c1ad;
+  padding: 3px 9px;
+}
+
+html[data-mode="vintage"] .wf-stat-pill strong {
+  color: #1a1a1a;
+}
+
+/* Embed frame */
+html[data-mode="vintage"] .wf-embed-bar {
+  background: #f3efe4;
+  border: 1px solid #c8c1ad;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+html[data-mode="vintage"] .wf-embed-title {
+  color: #1a1a1a;
+  font-size: 19px;
+}
+
+html[data-mode="vintage"] .wf-embed-body {
+  background: #fbfaf6;
+  border: 1px solid #c8c1ad;
+  border-top: none;
+}
+
+/* Tabs: flat underlined links */
+html[data-mode="vintage"] .wf-tabs {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #c8c1ad;
+  padding: 0 0 6px;
+  gap: 14px;
+}
+
+html[data-mode="vintage"] .wf-tab {
+  background: transparent;
+  color: #0000ee;
+  text-decoration: underline;
+  padding: 4px 2px;
+  font-size: 15px;
+}
+
+html[data-mode="vintage"] .wf-tab:hover {
+  background: transparent;
+  color: #0000ee;
+}
+
+html[data-mode="vintage"] .wf-tab.active {
+  background: transparent;
+  color: #1a1a1a;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid #1a1a1a;
+}
+
+/* Win98 / 2000 beveled controls & buttons */
+html[data-mode="vintage"] .wf-search,
+html[data-mode="vintage"] .wf-select {
+  background: #ffffff;
+  color: #1a1a1a;
+  font-family: "Times New Roman", Times, Georgia, serif;
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  outline: 1px solid #8a8270;
+}
+
+html[data-mode="vintage"] .wf-btn,
+html[data-mode="vintage"] .wf-embed-link,
+html[data-mode="vintage"] .wf-chip,
+html[data-mode="vintage"] .wf-view-toggle button {
+  background: #ece9d8;
+  color: #1a1a1a;
+  font-family: "Times New Roman", Times, Georgia, serif;
+  text-decoration: none;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+}
+
+html[data-mode="vintage"] .wf-btn:hover,
+html[data-mode="vintage"] .wf-embed-link:hover,
+html[data-mode="vintage"] .wf-chip:hover {
+  background: #e2dec9;
+  color: #1a1a1a;
+}
+
+html[data-mode="vintage"] .wf-btn-primary,
+html[data-mode="vintage"] .wf-chip.active,
+html[data-mode="vintage"] .wf-view-toggle button.active {
+  background: #1a1a1a;
+  color: #fbfaf6;
+  border-top: 2px solid #404040;
+  border-left: 2px solid #404040;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+html[data-mode="vintage"] .wf-view-toggle {
+  border: 1px solid #8a8270;
+  background: #ece9d8;
+}
+
+/* Badges: bare bordered labels */
+html[data-mode="vintage"] .wf-badge {
+  background: #f3efe4;
+  color: #1a1a1a;
+  border: 1px solid #8a8270;
+}
+
+/* Cards, tables, map, drawer */
+html[data-mode="vintage"] .wf-drawing-card,
+html[data-mode="vintage"] .wf-catalog-card,
+html[data-mode="vintage"] .wf-map-sidebar,
+html[data-mode="vintage"] .wf-chart-card,
+html[data-mode="vintage"] .wf-corpus-row,
+html[data-mode="vintage"] .wf-facts-grid,
+html[data-mode="vintage"] .wf-table-wrap,
+html[data-mode="vintage"] .wf-map-box {
+  background: #fbfaf6;
+  border: 1px solid #c8c1ad;
+}
+
+html[data-mode="vintage"] .wf-drawing-stage {
+  background: #f3efe4;
+  border-bottom: 1px solid #c8c1ad;
+}
+
+html[data-mode="vintage"] .wf-stage-btn {
+  background: #fbfaf6;
+  color: #1a1a1a;
+  border: 1px solid #1a1a1a;
+}
+
+html[data-mode="vintage"] .wf-card-actions {
+  border-top: 1px dashed #c8c1ad;
+}
+
+html[data-mode="vintage"] .wf-table th {
+  background: #f3efe4;
+  color: #1a1a1a;
+  border-bottom: 2px solid #1a1a1a;
+}
+
+html[data-mode="vintage"] .wf-table td {
+  border-bottom: 1px solid #c8c1ad;
+}
+
+html[data-mode="vintage"] .wf-table tbody tr:hover {
+  background: #f3efe4;
+}
+
+html[data-mode="vintage"] .wf-map-legend {
+  background: #fbfaf6;
+  border: 1px solid #1a1a1a;
+}
+
+html[data-mode="vintage"] .wf-dot {
+  border-radius: 50% !important;
+  border: 1px solid #1a1a1a;
+}
+
+html[data-mode="vintage"] .wf-drawer {
+  background: #fbfaf6;
+  border-left: 2px solid #1a1a1a;
+}
+
+html[data-mode="vintage"] .wf-drawer-head {
+  border-bottom: 2px solid #1a1a1a;
+}
+
+html[data-mode="vintage"] .wf-lightbox {
+  background: rgba(20, 20, 20, 0.94);
+}
+
