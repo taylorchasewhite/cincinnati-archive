@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import L from 'leaflet';
-import { Compass, Eye, MapPin, ZoomIn } from 'lucide-react';
+import { Building2, Compass, Eye, MapPin, ZoomIn } from 'lucide-react';
 import {
+  formatBaths,
   getKindLabel,
   getStreetViewUrl,
+  hasCountyPhoto,
   type FirthWork,
   type WorkImage,
   type WorkKind,
@@ -14,6 +16,8 @@ interface CincinnatiMapProps {
   onSelectWork: (work: FirthWork) => void;
   onOpenLightbox: (images: WorkImage[], index: number, title: string) => void;
 }
+
+type MapFilter = 'all' | 'drawings' | 'auditor';
 
 const PIN_COLORS: Record<WorkKind, string> = {
   drawing: '#c58a2c',
@@ -33,15 +37,20 @@ export function CincinnatiMap({
     [works]
   );
 
-  const [onlyDrawings, setOnlyDrawings] = useState(false);
+  const [filterMode, setFilterMode] = useState<MapFilter>('all');
   const [selectedId, setSelectedId] = useState<string>(
-    () => mappedWorks.find((w) => w.hasDrawing)?.id ?? mappedWorks[0]?.id ?? ''
+    () =>
+      mappedWorks.find((w) => w.hasDrawing && hasCountyPhoto(w))?.id ??
+      mappedWorks.find((w) => w.hasDrawing)?.id ??
+      mappedWorks[0]?.id ??
+      ''
   );
 
-  const visibleWorks = useMemo(
-    () => (onlyDrawings ? mappedWorks.filter((w) => w.hasDrawing) : mappedWorks),
-    [mappedWorks, onlyDrawings]
-  );
+  const visibleWorks = useMemo(() => {
+    if (filterMode === 'drawings') return mappedWorks.filter((w) => w.hasDrawing);
+    if (filterMode === 'auditor') return mappedWorks.filter(hasCountyPhoto);
+    return mappedWorks;
+  }, [mappedWorks, filterMode]);
 
   const selected =
     visibleWorks.find((w) => w.id === selectedId) ?? visibleWorks[0] ?? null;
@@ -80,7 +89,6 @@ export function CincinnatiMap({
     if (!map || !layer) return;
 
     layer.clearLayers();
-    const bounds: L.LatLngExpression[] = [];
 
     visibleWorks.forEach((work) => {
       if (work.lat == null || work.lng == null) return;
@@ -94,19 +102,29 @@ export function CincinnatiMap({
         fillOpacity: 0.92,
       });
 
+      const sqFtTip = work.auditor?.finishedSqFt
+        ? ` · ${work.auditor.finishedSqFt.toLocaleString()} sq ft`
+        : '';
       marker.bindTooltip(
-        `<strong>${work.title}</strong><br/>${work.dateLabel} · ${work.neighborhood}`,
+        `<strong>${work.title}</strong><br/>${work.dateLabel} · ${work.neighborhood}${sqFtTip}`,
         { direction: 'top', offset: [0, -8] }
       );
       marker.on('click', () => setSelectedId(work.id));
       marker.addTo(layer);
-      bounds.push([work.lat, work.lng]);
     });
+  }, [visibleWorks, selected?.id]);
 
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map) return;
+    const bounds: L.LatLngExpression[] = [];
+    visibleWorks.forEach((w) => {
+      if (w.lat != null && w.lng != null) bounds.push([w.lat, w.lng]);
+    });
     if (bounds.length > 1) {
       map.fitBounds(L.latLngBounds(bounds), { padding: [36, 36], maxZoom: 14 });
     }
-  }, [visibleWorks, selected?.id]);
+  }, [visibleWorks]);
 
   const streetViewUrl = selected ? getStreetViewUrl(selected) : null;
   const drawings = selected
@@ -116,6 +134,10 @@ export function CincinnatiMap({
     ? selected.images.filter((i) => i.category !== 'drawing')
     : [];
   const orderedImages = [...drawings, ...otherImages];
+  const auditorPhotoCount = useMemo(
+    () => mappedWorks.filter(hasCountyPhoto).length,
+    [mappedWorks]
+  );
 
   return (
     <div>
@@ -123,21 +145,28 @@ export function CincinnatiMap({
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
           <button
             type="button"
-            className={`wf-chip ${!onlyDrawings ? 'active' : ''}`}
-            onClick={() => setOnlyDrawings(false)}
+            className={`wf-chip ${filterMode === 'all' ? 'active' : ''}`}
+            onClick={() => setFilterMode('all')}
           >
             All Mapped Sites ({mappedWorks.length})
           </button>
           <button
             type="button"
-            className={`wf-chip ${onlyDrawings ? 'active' : ''}`}
-            onClick={() => setOnlyDrawings(true)}
+            className={`wf-chip ${filterMode === 'auditor' ? 'active' : ''}`}
+            onClick={() => setFilterMode('auditor')}
+          >
+            County Auditor Photos ({auditorPhotoCount})
+          </button>
+          <button
+            type="button"
+            className={`wf-chip ${filterMode === 'drawings' ? 'active' : ''}`}
+            onClick={() => setFilterMode('drawings')}
           >
             Sites with Drawings ({mappedWorks.filter((w) => w.hasDrawing).length})
           </button>
         </div>
         <span style={{ fontSize: 12.5, color: 'var(--ink-muted)' }}>
-          Click any pin to inspect drawings, county photos & Street View
+          Click any pin to inspect drawings, Auditor records, county photos &amp; Street View
         </span>
       </div>
 
@@ -195,7 +224,8 @@ export function CincinnatiMap({
                   />
                   <div className="wf-stage-controls">
                     <span className="wf-stage-btn">
-                      <ZoomIn size={12} /> {orderedImages.length} scans
+                      <ZoomIn size={12} /> {orderedImages.length}{' '}
+                      {orderedImages.length === 1 ? 'photo / scan' : 'photos / scans'}
                     </span>
                   </div>
                 </div>
@@ -226,6 +256,38 @@ export function CincinnatiMap({
                     <div className="wf-fact-value">{selected.planNumber}</div>
                   </div>
                 )}
+                {selected.auditor?.finishedSqFt && (
+                  <div>
+                    <div className="wf-fact-label">Finished Area</div>
+                    <div className="wf-fact-value">
+                      {selected.auditor.finishedSqFt.toLocaleString()} sq ft
+                    </div>
+                  </div>
+                )}
+                {selected.auditor?.bedrooms != null && (
+                  <div>
+                    <div className="wf-fact-label">Beds / Baths</div>
+                    <div className="wf-fact-value">
+                      {selected.auditor.bedrooms} bd ·{' '}
+                      {formatBaths(
+                        selected.auditor.fullBaths,
+                        selected.auditor.halfBaths
+                      ) ?? '—'}
+                    </div>
+                  </div>
+                )}
+                {selected.auditor?.exteriorWall && (
+                  <div>
+                    <div className="wf-fact-label">Exterior Wall</div>
+                    <div className="wf-fact-value">{selected.auditor.exteriorWall}</div>
+                  </div>
+                )}
+                {selected.auditor?.yearBuilt && (
+                  <div>
+                    <div className="wf-fact-label">Auditor Year Built</div>
+                    <div className="wf-fact-value">{selected.auditor.yearBuilt}</div>
+                  </div>
+                )}
               </div>
 
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 'auto' }}>
@@ -244,6 +306,16 @@ export function CincinnatiMap({
                     rel="noreferrer"
                   >
                     <Compass size={13} /> Street View
+                  </a>
+                )}
+                {selected.auditor && (
+                  <a
+                    className="wf-btn"
+                    href={selected.auditor.auditorUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <Building2 size={13} /> Auditor Card
                   </a>
                 )}
               </div>

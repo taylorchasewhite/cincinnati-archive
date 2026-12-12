@@ -1,9 +1,11 @@
 import { useEffect } from 'react';
-import { Compass, ExternalLink, MapPin, X, ZoomIn } from 'lucide-react';
+import { Building2, Compass, ExternalLink, MapPin, X, ZoomIn } from 'lucide-react';
 import {
+  formatBaths,
   getGoogleMapsUrl,
   getKindLabel,
   getStreetViewUrl,
+  hasCountyPhoto,
   type FirthWork,
   type WorkImage,
 } from '../types';
@@ -50,6 +52,29 @@ export function WorkDetailDrawer({
   if (work.copyrightId) facts.push(['Copyright ID', work.copyrightId]);
   if (work.cost) facts.push(['Reported Cost', work.cost]);
 
+  const auditor = work.auditor;
+  const auditorFacts: Array<[string, string]> = [];
+  if (auditor) {
+    auditorFacts.push(['Parcel ID', auditor.parcelId]);
+    if (auditor.yearBuilt) auditorFacts.push(['Auditor Year Built', String(auditor.yearBuilt)]);
+    if (auditor.finishedSqFt) {
+      auditorFacts.push(['Finished Area', `${auditor.finishedSqFt.toLocaleString()} sq ft`]);
+    }
+    if (auditor.stories) auditorFacts.push(['Stories', auditor.stories]);
+    if (auditor.exteriorWall) auditorFacts.push(['Exterior Wall', auditor.exteriorWall]);
+    if (auditor.totalRooms) auditorFacts.push(['Total Rooms', String(auditor.totalRooms)]);
+    if (auditor.bedrooms != null) auditorFacts.push(['Bedrooms', String(auditor.bedrooms)]);
+    const baths = formatBaths(auditor.fullBaths, auditor.halfBaths);
+    if (baths) auditorFacts.push(['Bathrooms', baths]);
+    if (auditor.fireplaces != null && auditor.fireplaces > 0) {
+      auditorFacts.push(['Fireplaces', String(auditor.fireplaces)]);
+    }
+    if (auditor.basement) auditorFacts.push(['Basement', auditor.basement]);
+    if (auditor.garageCars != null && auditor.garageCars > 0) {
+      auditorFacts.push(['Basement Garage', `${auditor.garageCars}-car`]);
+    }
+  }
+
   return (
     <div
       className="wf-drawer-backdrop"
@@ -65,6 +90,9 @@ export function WorkDetailDrawer({
               <span className={`wf-badge wf-badge-${work.kind}`}>{getKindLabel(work.kind)}</span>
               {work.hasDrawing && (
                 <span className="wf-badge wf-badge-drawing">Surviving Drawings</span>
+              )}
+              {hasCountyPhoto(work) && (
+                <span className="wf-badge wf-badge-commission">County Auditor Photo</span>
               )}
             </div>
             <h2
@@ -88,7 +116,7 @@ export function WorkDetailDrawer({
           </button>
         </div>
 
-        {(streetViewUrl || mapsUrl) && (
+        {(streetViewUrl || mapsUrl || auditor) && (
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
             {streetViewUrl && (
               <a
@@ -103,6 +131,16 @@ export function WorkDetailDrawer({
             {mapsUrl && (
               <a className="wf-btn" href={mapsUrl} target="_blank" rel="noreferrer">
                 <ExternalLink size={14} /> Google Maps Pin
+              </a>
+            )}
+            {auditor && (
+              <a
+                className="wf-btn"
+                href={auditor.auditorUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <Building2 size={14} /> Auditor Card ({auditor.parcelId})
               </a>
             )}
           </div>
@@ -162,6 +200,35 @@ export function WorkDetailDrawer({
             </div>
           ))}
         </div>
+
+        {auditor && auditorFacts.length > 0 && (
+          <section>
+            <div className="wf-auditor-head">
+              <div className="wf-eyebrow" style={{ marginBottom: 0 }}>
+                Hamilton County Auditor Property Record
+              </div>
+              <a
+                className="wf-auditor-link"
+                href={auditor.auditorUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Official Parcel Record <ExternalLink size={11} />
+              </a>
+            </div>
+            <div className="wf-facts-grid">
+              {auditorFacts.map(([label, value]) => (
+                <div key={label}>
+                  <div className="wf-fact-label">{label}</div>
+                  <div className="wf-fact-value">{value}</div>
+                </div>
+              ))}
+            </div>
+            {auditor.earlyDeedNote && (
+              <p className="wf-auditor-note">{auditor.earlyDeedNote}</p>
+            )}
+          </section>
+        )}
 
         <section>
           <div className="wf-eyebrow" style={{ marginBottom: 6 }}>

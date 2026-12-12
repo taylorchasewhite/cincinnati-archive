@@ -32,7 +32,7 @@ flowchart LR
 
     subgraph CAGIS["Hamilton County Open Data (Enrichment Pipeline)"]
         ArcGIS[CAGIS AuditorParcelInformation<br/>Layers 15 & 17]
-        Wedge[wedge.hcauditor.org<br/>Official Exterior Photos]
+        Wedge[wedge1.hcauditor.org<br/>Appraisal, Transfers & Exterior Photos]
         ArcGIS --> Wedge
     end
 
@@ -76,6 +76,17 @@ erDiagram
         number lat
         number lng
     }
+    AUDITOR_RECORD {
+        string parcelId
+        string auditorUrl
+        number yearBuilt
+        number finishedSqFt
+        string stories
+        string exteriorWall
+        number bedrooms
+        number fullBaths
+        number fireplaces
+    }
     IMAGE {
         string src
         string caption
@@ -89,6 +100,7 @@ erDiagram
         string page
         string snippet
     }
+    WORK ||--o| AUDITOR_RECORD : "has parcel specs"
     WORK ||--o{ IMAGE : "has archival scans"
 ```
 

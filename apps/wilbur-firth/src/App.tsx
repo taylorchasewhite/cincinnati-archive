@@ -8,7 +8,13 @@ import {
 } from 'lucide-react';
 import worksData from './data/firth-works.json';
 import corpusData from './data/firth-corpus.json';
-import type { CorpusRecord, FirthWork, ViewMode, WorkImage } from './types';
+import {
+  hasCountyPhoto,
+  type CorpusRecord,
+  type FirthWork,
+  type ViewMode,
+  type WorkImage,
+} from './types';
 import { DrawingsGallery } from './components/DrawingsGallery';
 import { CatalogView } from './components/CatalogView';
 import { CincinnatiMap } from './components/CincinnatiMap';
@@ -51,7 +57,7 @@ function parseInitialParams(): {
   const isEmbed = params.get('embed') === '1' || params.get('embed') === 'true';
   const rawMode = params.get('mode') as ViewMode | null;
   const mode: ViewMode =
-    rawMode && rawMode in MODE_META ? rawMode : 'drawings';
+    rawMode && rawMode in MODE_META ? rawMode : isEmbed ? 'drawings' : 'map';
   const embedId = params.get('embedId') || `wf-${mode}`;
 
   const rawTheme = params.get('theme') || params.get('siteMode');
@@ -144,6 +150,7 @@ export default function App() {
   }, [isEmbed, embedId, mode]);
 
   const drawingCount = WORKS.filter((w) => w.hasDrawing).length;
+  const auditorPhotoCount = WORKS.filter(hasCountyPhoto).length;
   const mappedCount = WORKS.filter((w) => w.lat != null && w.lng != null).length;
   const fullArchiveUrl = `${window.location.origin}${window.location.pathname}?mode=${mode}`;
 
@@ -196,26 +203,50 @@ export default function App() {
       ) : (
         <>
           <header className="wf-hero">
-            <div className="wf-eyebrow">Cincinnati Architectural Archive · 1893–1968</div>
+            <div className="wf-eyebrow">Cincinnati Architectural Archive · 1889–1959</div>
             <h1>Wilbur M. Firth — Architectural Drawings & Works</h1>
             <p className="wf-hero-sub">
               An interactive visual repository of Cincinnati residential architect Wilbur M.
-              Firth (1893–1968), centered on his surviving signed drawings, floor plans,
-              copyright filings, and mapped Greater Cincinnati commissions.
+              Firth (1889–1959), uniting his surviving signed drawings, floor plans,
+              copyright filings, Hamilton County Auditor photos &amp; parcel records, and
+              mapped Greater Cincinnati commissions.
             </p>
             <div className="wf-stats-strip">
-              <span className="wf-stat-pill">
-                <strong>{drawingCount}</strong> Works with Drawings / Floor Plans
-              </span>
-              <span className="wf-stat-pill">
-                <strong>{WORKS.length}</strong> Cataloged Works
-              </span>
-              <span className="wf-stat-pill">
+              <button
+                type="button"
+                className="wf-stat-pill"
+                onClick={() => setMode('map')}
+              >
                 <strong>{mappedCount}</strong> Mapped Cincinnati Sites
-              </span>
-              <span className="wf-stat-pill">
+              </button>
+              <button
+                type="button"
+                className="wf-stat-pill"
+                onClick={() => setMode('explorer')}
+              >
+                <strong>{auditorPhotoCount}</strong> County Auditor Photos &amp; Records
+              </button>
+              <button
+                type="button"
+                className="wf-stat-pill"
+                onClick={() => setMode('drawings')}
+              >
+                <strong>{drawingCount}</strong> Works with Drawings / Floor Plans
+              </button>
+              <button
+                type="button"
+                className="wf-stat-pill"
+                onClick={() => setMode('explorer')}
+              >
+                <strong>{WORKS.length}</strong> Cataloged Works
+              </button>
+              <button
+                type="button"
+                className="wf-stat-pill"
+                onClick={() => setMode('timeline')}
+              >
                 <strong>{CORPUS.length}</strong> Dated Press Records (1912–1996)
-              </span>
+              </button>
             </div>
           </header>
 
@@ -224,20 +255,20 @@ export default function App() {
               <button
                 type="button"
                 role="tab"
-                aria-selected={mode === 'drawings'}
-                className={`wf-tab ${mode === 'drawings' ? 'active' : ''}`}
-                onClick={() => setMode('drawings')}
-              >
-                <FileImage size={15} /> Drawings Gallery
-              </button>
-              <button
-                type="button"
-                role="tab"
                 aria-selected={mode === 'map'}
                 className={`wf-tab ${mode === 'map' ? 'active' : ''}`}
                 onClick={() => setMode('map')}
               >
                 <MapIcon size={15} /> Cincinnati Map
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={mode === 'drawings'}
+                className={`wf-tab ${mode === 'drawings' ? 'active' : ''}`}
+                onClick={() => setMode('drawings')}
+              >
+                <FileImage size={15} /> Drawings Gallery
               </button>
               <button
                 type="button"

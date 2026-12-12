@@ -9,6 +9,23 @@ export interface WorkImage {
   category: ImageCategory;
 }
 
+export interface AuditorRecord {
+  parcelId: string;
+  auditorUrl: string;
+  yearBuilt?: number;
+  finishedSqFt?: number;
+  stories?: string;
+  exteriorWall?: string;
+  totalRooms?: number;
+  bedrooms?: number;
+  fullBaths?: number;
+  halfBaths?: number;
+  fireplaces?: number;
+  basement?: string;
+  garageCars?: number;
+  earlyDeedNote?: string;
+}
+
 export interface FirthWork {
   id: string;
   title: string;
@@ -33,6 +50,37 @@ export interface FirthWork {
   lat: number | null;
   lng: number | null;
   images: WorkImage[];
+  auditor?: AuditorRecord;
+}
+
+export function hasCountyPhoto(work: FirthWork): boolean {
+  return work.images.some((i) => i.category === 'county');
+}
+
+export function formatBaths(full?: number, half?: number): string | null {
+  if (full == null && half == null) return null;
+  const f = full ?? 0;
+  const h = half ?? 0;
+  if (h === 0) return `${f} full`;
+  return `${f} full, ${h} half`;
+}
+
+export function formatAuditorCompact(auditor: AuditorRecord): string {
+  const parts: string[] = [];
+  if (auditor.finishedSqFt) {
+    parts.push(`${auditor.finishedSqFt.toLocaleString()} sq ft`);
+  }
+  if (auditor.bedrooms != null) {
+    parts.push(`${auditor.bedrooms} bd`);
+  }
+  if (auditor.fullBaths != null) {
+    const half = auditor.halfBaths ? `.${auditor.halfBaths}` : '';
+    parts.push(`${auditor.fullBaths}${half} ba`);
+  }
+  if (auditor.yearBuilt) {
+    parts.push(`Auditor YB ${auditor.yearBuilt}`);
+  }
+  return parts.join(' · ');
 }
 
 export interface CorpusRecord {

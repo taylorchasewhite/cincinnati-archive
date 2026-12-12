@@ -44,7 +44,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 1112 Paxton Ave (Parcel 004400040088, built 1935).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "044-0004-0088-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/0440004008800/2025/summary",
+      "yearBuilt": 1935,
+      "finishedSqFt": 2765,
+      "stories": "2",
+      "exteriorWall": "Frame & Masonry (F/M 93-94)",
+      "totalRooms": 6,
+      "bedrooms": 3,
+      "fullBaths": 3,
+      "halfBaths": 2,
+      "fireplaces": 3,
+      "basement": "Part Basement",
+      "garageCars": 1
+    }
   },
   {
     "id": "wf-glenside-1935",
@@ -162,7 +177,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 4818 Reading Rd (Parcel 013100070046, built 1928).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "131-0007-0046-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/1310007004600/2025/summary",
+      "yearBuilt": 1928,
+      "finishedSqFt": 1257,
+      "stories": "1",
+      "exteriorWall": "Brick",
+      "totalRooms": 6,
+      "bedrooms": 2,
+      "fullBaths": 1,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Full Basement",
+      "garageCars": 0
+    }
   },
   {
     "id": "wf-avalon-1927",
@@ -239,7 +269,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 4788 Reading Rd (Parcel 013100070048, built 1927).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "131-0007-0048-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/1310007004800/2025/summary",
+      "yearBuilt": 1927,
+      "finishedSqFt": 2240,
+      "stories": "2",
+      "exteriorWall": "Frame & Masonry (F/M 93-94)",
+      "totalRooms": 7,
+      "bedrooms": 4,
+      "fullBaths": 2,
+      "halfBaths": 1,
+      "fireplaces": 1,
+      "basement": "Full Basement",
+      "garageCars": 1
+    }
   },
   {
     "id": "wf-earls-court-1928",
@@ -375,7 +420,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 4762 Reading Rd (Parcel 013100070143, built 1930).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "131-0007-0143-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/1310007014300/2025/summary",
+      "yearBuilt": 1930,
+      "finishedSqFt": 1598,
+      "stories": "1",
+      "exteriorWall": "Brick",
+      "totalRooms": 6,
+      "bedrooms": 2,
+      "fullBaths": 1,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Full Basement",
+      "garageCars": 1
+    }
   },
   {
     "id": "wf-mannington-1935",
@@ -897,7 +957,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 1526 Wittekind Te (Parcel 024700010067, built 1935).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "247-0001-0067-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/2470001006700/2025/summary",
+      "yearBuilt": 1935,
+      "finishedSqFt": 1846,
+      "stories": "1",
+      "exteriorWall": "Brick",
+      "totalRooms": 7,
+      "bedrooms": 3,
+      "fullBaths": 2,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Full Basement",
+      "garageCars": 1
+    }
   },
   {
     "id": "wf-schildemeyer",
@@ -971,7 +1046,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 1119 Salisbury Dr (Parcel 001900040003, built 1931).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "019-0004-0003-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/0190004000300/2025/summary",
+      "yearBuilt": 1931,
+      "finishedSqFt": 1870,
+      "stories": "2",
+      "exteriorWall": "Frame & Masonry (F/M 93-94)",
+      "totalRooms": 7,
+      "bedrooms": 3,
+      "fullBaths": 1,
+      "halfBaths": 1,
+      "fireplaces": 1,
+      "basement": "Part Basement",
+      "garageCars": 1
+    }
   },
   {
     "id": "wf-salisbury-east-1930",
@@ -1079,7 +1169,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 6026 Kennedy Ave (Parcel 012900040023, built 1938).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "129-0004-0023-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/1290004002300/2025/summary",
+      "yearBuilt": 1938,
+      "finishedSqFt": 1550,
+      "stories": "2",
+      "exteriorWall": "Stucco",
+      "totalRooms": 7,
+      "bedrooms": 4,
+      "fullBaths": 2,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Full Basement",
+      "garageCars": 2
+    }
   },
   {
     "id": "wf-cheviot-3443",
@@ -1119,7 +1224,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 3443 Cheviot Ave (Parcel 021100710024, built 1929).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "211-0071-0024-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/2110071002400/2025/summary",
+      "yearBuilt": 1929,
+      "finishedSqFt": 2164,
+      "stories": "2",
+      "exteriorWall": "Brick",
+      "totalRooms": 8,
+      "bedrooms": 2,
+      "fullBaths": 2,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Full Basement",
+      "garageCars": 0
+    }
   },
   {
     "id": "wf-verne-4204",
@@ -1250,7 +1370,23 @@
         "caption": "Hamilton County Auditor exterior photo ? 1859 Keys Crescent None (Parcel 005600030016, built 1921).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "056-0003-0016-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/0560003001600/2025/summary",
+      "yearBuilt": 1921,
+      "finishedSqFt": 4129,
+      "stories": "2",
+      "exteriorWall": "Stucco",
+      "totalRooms": 9,
+      "bedrooms": 4,
+      "fullBaths": 3,
+      "halfBaths": 1,
+      "fireplaces": 2,
+      "basement": "Part Basement",
+      "garageCars": 2,
+      "earlyDeedNote": "Earliest digitized Auditor transfer records Warren E. Richards family estate holding (Aug 1, 1951)."
+    }
   },
   {
     "id": "wf-cross-lane",
@@ -1418,7 +1554,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 4900 Madison Rd (Parcel 005100050083, built 1924).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "051-0005-0083-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/0510005008300/2025/summary",
+      "yearBuilt": 1924,
+      "finishedSqFt": 2189,
+      "stories": "2",
+      "exteriorWall": "Stucco",
+      "totalRooms": 8,
+      "bedrooms": 3,
+      "fullBaths": 1,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Full Basement",
+      "garageCars": 1
+    }
   },
   {
     "id": "wf-eastwood-5068",
@@ -1494,7 +1645,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 5068 W Eastwood Cr (Parcel 005100050129, built 1940).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "051-0005-0129-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/0510005012900/2025/summary",
+      "yearBuilt": 1940,
+      "finishedSqFt": 1772,
+      "stories": "1.5",
+      "exteriorWall": "Frame & Masonry (F/M 93-94)",
+      "totalRooms": 7,
+      "bedrooms": 3,
+      "fullBaths": 3,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Full Basement",
+      "garageCars": 0
+    }
   },
   {
     "id": "wf-eastwood-5081",
@@ -1570,7 +1736,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 5081 W Eastwood Cr (Parcel 005100050100, built 1949).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "051-0005-0100-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/0510005010000/2025/summary",
+      "yearBuilt": 1949,
+      "finishedSqFt": 1327,
+      "stories": "1",
+      "exteriorWall": "Brick",
+      "totalRooms": 5,
+      "bedrooms": 2,
+      "fullBaths": 1,
+      "halfBaths": 1,
+      "fireplaces": 1,
+      "basement": "Full Basement",
+      "garageCars": 0
+    }
   },
   {
     "id": "wf-linwood-salisbury-1928",
@@ -1593,7 +1774,7 @@
     "meta": {
       "Source": "Cincinnati Enquirer, Dec 23, 1928, p. 35"
     },
-    "summary": "The Cincinnati Enquirer (December 23, 1928, p. 35) reported that builder George E. Thurner commissioned Wilbur M. Firth to design English bungalows at the northwest corner of Linwood Road and Salisbury Drive?connecting Firth to Salisbury Drive two years before Harry D. Long's 1930?1931 builds.",
+    "summary": "The Cincinnati Enquirer (December 23, 1928, p. 35) reported that builder George E. Thurner commissioned Wilbur M. Firth to design English bungalows at the northwest corner of Linwood Road and Salisbury Drive?connecting Firth to Salisbury Drive two years before Harry D. Long's 1930–1931 builds.",
     "notes": [
       "Located directly at the entrance to Salisbury Drive in Mt. Lookout."
     ],
@@ -1629,7 +1810,7 @@
     "meta": {
       "Directories": "1935 Williams Cincinnati Directory & 1929?1934 U.S. Copyright Cards"
     },
-    "summary": "Firth's long-running Oakley Square architectural studio at 3040 Madison Road, listed on his 1929?1934 U.S. Copyright Office blueprint applications and Cincinnati city directories across his peak residential decade.",
+    "summary": "Firth's long-running Oakley Square architectural studio at 3040 Madison Road, listed on his 1929–1934 U.S. Copyright Office blueprint applications and Cincinnati city directories across his peak residential decade.",
     "notes": [
       "Earlier 1912 realty practice was at 87 Perin Building downtown."
     ],
@@ -1685,7 +1866,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 3710 Michigan Ave (Parcel 004000040212, built 1917).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "040-0004-0212-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/0400004021200/2025/summary",
+      "yearBuilt": 1917,
+      "finishedSqFt": 1255,
+      "stories": "1.5",
+      "exteriorWall": "Frame & Masonry (F/M 93-94)",
+      "totalRooms": 6,
+      "bedrooms": 3,
+      "fullBaths": 1,
+      "halfBaths": 0,
+      "fireplaces": 1,
+      "basement": "Full Basement",
+      "garageCars": 0
+    }
   },
   {
     "id": "wf-kennedy-6030",
@@ -1727,7 +1923,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 6030 Kennedy Ave (Parcel 012900040028, built 1928).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "129-0004-0028-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/1290004002800/2025/summary",
+      "yearBuilt": 1928,
+      "finishedSqFt": 816,
+      "stories": "1",
+      "exteriorWall": "Frame/Siding",
+      "totalRooms": 5,
+      "bedrooms": 2,
+      "fullBaths": 1,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Full Basement",
+      "garageCars": 0
+    }
   },
   {
     "id": "wf-brotherton-3240",
@@ -1767,7 +1978,11 @@
         "caption": "Hamilton County Auditor exterior photo ? 3240 Brotherton Rd (Parcel 005000040076, built n/a).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "050-0004-0076-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/0500004007600/2025/summary"
+    }
   },
   {
     "id": "wf-meyer-3340",
@@ -1809,7 +2024,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 3340 Meyer Pl (Parcel 020900030105, built 1928).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "209-0003-0105-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/2090003010500/2025/summary",
+      "yearBuilt": 1928,
+      "finishedSqFt": 1930,
+      "stories": "1",
+      "exteriorWall": "Brick",
+      "totalRooms": 7,
+      "bedrooms": 4,
+      "fullBaths": 2,
+      "halfBaths": 1,
+      "fireplaces": 1,
+      "basement": "Full Basement",
+      "garageCars": 1
+    }
   },
   {
     "id": "wf-meyer-3344",
@@ -1851,7 +2081,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 3344 Meyer Pl (Parcel 020900030100, built 1929).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "209-0003-0100-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/2090003010000/2025/summary",
+      "yearBuilt": 1929,
+      "finishedSqFt": 1581,
+      "stories": "1",
+      "exteriorWall": "Brick",
+      "totalRooms": 7,
+      "bedrooms": 4,
+      "fullBaths": 1,
+      "halfBaths": 1,
+      "fireplaces": 1,
+      "basement": "Full Basement",
+      "garageCars": 1
+    }
   },
   {
     "id": "wf-rosemont-1032",
@@ -1893,7 +2138,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 1032 Rosemont Ave (Parcel 017900750471, built 1928).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "179-0075-0471-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/1790075047100/2025/summary",
+      "yearBuilt": 1928,
+      "finishedSqFt": 2224,
+      "stories": "2",
+      "exteriorWall": "Brick",
+      "totalRooms": 11,
+      "bedrooms": 4,
+      "fullBaths": 2,
+      "halfBaths": 0,
+      "fireplaces": 2,
+      "basement": "Full Basement",
+      "garageCars": 0
+    }
   },
   {
     "id": "wf-rosemont-1036",
@@ -1935,7 +2195,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 1036 Rosemont Ave (Parcel 017900750469, built 1928).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "179-0075-0469-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/1790075046900/2025/summary",
+      "yearBuilt": 1928,
+      "finishedSqFt": 2237,
+      "stories": "2",
+      "exteriorWall": "Brick",
+      "totalRooms": 9,
+      "bedrooms": 4,
+      "fullBaths": 2,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Full Basement",
+      "garageCars": 0
+    }
   },
   {
     "id": "wf-verne-4215",
@@ -1977,7 +2252,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 4215 Verne Ave (Parcel 005000010075, built 1928).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "050-0001-0075-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/0500001007500/2025/summary",
+      "yearBuilt": 1928,
+      "finishedSqFt": 1934,
+      "stories": "2",
+      "exteriorWall": "Frame & Masonry (F/M 95)",
+      "totalRooms": 9,
+      "bedrooms": 3,
+      "fullBaths": 3,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Full Basement",
+      "garageCars": 0
+    }
   },
   {
     "id": "wf-millrich-3429",
@@ -2020,7 +2310,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 3429 Millrich Ave (Parcel 020900030133, built 1930).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "209-0003-0133-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/2090003013300/2025/summary",
+      "yearBuilt": 1930,
+      "finishedSqFt": 1500,
+      "stories": "2",
+      "exteriorWall": "Frame & Masonry (F/M 93-94)",
+      "totalRooms": 7,
+      "bedrooms": 3,
+      "fullBaths": 1,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Part Basement",
+      "garageCars": 1
+    }
   },
   {
     "id": "wf-glengate-5759",
@@ -2063,7 +2368,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 5759 Glengate Ln (Parcel 012100010261, built 1929).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "121-0001-0261-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/1210001026100/2025/summary",
+      "yearBuilt": 1929,
+      "finishedSqFt": 1764,
+      "stories": "2",
+      "exteriorWall": "Frame & Masonry (F/M 93-94)",
+      "totalRooms": 7,
+      "bedrooms": 3,
+      "fullBaths": 2,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Full Basement",
+      "garageCars": 0
+    }
   },
   {
     "id": "wf-berkley-1733",
@@ -2105,7 +2425,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 1733 Berkley Ave (Parcel 013100070150, built 1930).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "131-0007-0150-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/1310007015000/2025/summary",
+      "yearBuilt": 1930,
+      "finishedSqFt": 1832,
+      "stories": "2",
+      "exteriorWall": "Frame & Masonry (F/M 93-94)",
+      "totalRooms": 7,
+      "bedrooms": 3,
+      "fullBaths": 1,
+      "halfBaths": 1,
+      "fireplaces": 1,
+      "basement": "Full Basement",
+      "garageCars": 1
+    }
   },
   {
     "id": "wf-beverly-hills-1103",
@@ -2148,7 +2483,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 1103 Beverly Hill Dr (Parcel 001900030030, built 1928).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "019-0003-0030-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/0190003003000/2025/summary",
+      "yearBuilt": 1928,
+      "finishedSqFt": 2737,
+      "stories": "2",
+      "exteriorWall": "Stucco",
+      "totalRooms": 9,
+      "bedrooms": 4,
+      "fullBaths": 2,
+      "halfBaths": 1,
+      "fireplaces": 1,
+      "basement": "Part Basement",
+      "garageCars": 2
+    }
   },
   {
     "id": "wf-considine-476",
@@ -2190,7 +2540,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 476 Considine Ave (Parcel 017700350106, built 1929).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "177-0035-0106-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/1770035010600/2025/summary",
+      "yearBuilt": 1929,
+      "finishedSqFt": 2225,
+      "stories": "2",
+      "exteriorWall": "Frame & Masonry (F/M 93-94)",
+      "totalRooms": 8,
+      "bedrooms": 4,
+      "fullBaths": 2,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Full Basement",
+      "garageCars": 0
+    }
   },
   {
     "id": "wf-garden-1859",
@@ -2232,7 +2597,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 1859 Garden Ln (Parcel 011900020336, built 1931).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "119-0002-0336-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/1190002033600/2025/summary",
+      "yearBuilt": 1931,
+      "finishedSqFt": 1311,
+      "stories": "2",
+      "exteriorWall": "Frame & Masonry (F/M 93-94)",
+      "totalRooms": 6,
+      "bedrooms": 3,
+      "fullBaths": 1,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Full Basement",
+      "garageCars": 0
+    }
   },
   {
     "id": "wf-wilaray-1948",
@@ -2274,7 +2654,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 1948 Wilaray Te (Parcel 000100030178, built 1930).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "001-0003-0178-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/0010003017800/2025/summary",
+      "yearBuilt": 1930,
+      "finishedSqFt": 2242,
+      "stories": "1.5",
+      "exteriorWall": "Stucco",
+      "totalRooms": 9,
+      "bedrooms": 3,
+      "fullBaths": 3,
+      "halfBaths": 0,
+      "fireplaces": 1,
+      "basement": "Full Basement",
+      "garageCars": 0
+    }
   },
   {
     "id": "wf-egan-hills-1022",
@@ -2316,7 +2711,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 1022 Egan Hills Dr (Parcel 011100060024, built 1932).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "111-0006-0024-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/1110006002400/2025/summary",
+      "yearBuilt": 1932,
+      "finishedSqFt": 1813,
+      "stories": "2",
+      "exteriorWall": "Frame & Masonry (F/M 93-94)",
+      "totalRooms": 7,
+      "bedrooms": 3,
+      "fullBaths": 1,
+      "halfBaths": 0,
+      "fireplaces": 1,
+      "basement": "Full Basement",
+      "garageCars": 1
+    }
   },
   {
     "id": "wf-victoria-3147",
@@ -2358,7 +2768,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 3147 Victoria Ave (Parcel 00390A060043, built 1931).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "039-0A06-0043-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/0390A06004300/2025/summary",
+      "yearBuilt": 1931,
+      "finishedSqFt": 3036,
+      "stories": "2",
+      "exteriorWall": "Frame & Masonry (F/M 93-94)",
+      "totalRooms": 9,
+      "bedrooms": 5,
+      "fullBaths": 3,
+      "halfBaths": 2,
+      "fireplaces": 2,
+      "basement": "Full Basement",
+      "garageCars": 2
+    }
   },
   {
     "id": "wf-avon-1338",
@@ -2401,7 +2826,23 @@
         "caption": "Hamilton County Auditor exterior photo ? 1338 Avon Dr (Parcel 011600020178, built 1932).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "116-0002-0178-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/1160002017800/2025/summary",
+      "yearBuilt": 1932,
+      "finishedSqFt": 1713,
+      "stories": "1",
+      "exteriorWall": "Frame & Masonry (F/M 95)",
+      "totalRooms": 7,
+      "bedrooms": 4,
+      "fullBaths": 2,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Full Basement",
+      "garageCars": 1,
+      "earlyDeedNote": "Earliest digitized Auditor transfer records Fanny K. Kuhr ownership (Dec 15, 1938)."
+    }
   },
   {
     "id": "wf-beech-view-6232",
@@ -2443,7 +2884,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 6232 Beech View Cr (Parcel 012800040062, built 1931).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "128-0004-0062-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/1280004006200/2025/summary",
+      "yearBuilt": 1931,
+      "finishedSqFt": 2236,
+      "stories": "2",
+      "exteriorWall": "Frame & Masonry (F/M 93-94)",
+      "totalRooms": 7,
+      "bedrooms": 3,
+      "fullBaths": 1,
+      "halfBaths": 1,
+      "fireplaces": 1,
+      "basement": "Full Basement",
+      "garageCars": 2
+    }
   },
   {
     "id": "wf-elkton-1506",
@@ -2485,7 +2941,22 @@
         "caption": "Hamilton County Auditor exterior photo ? 1506 Elkton Pl (Parcel 023300030155, built 1932).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "233-0003-0155-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/2330003015500/2025/summary",
+      "yearBuilt": 1932,
+      "finishedSqFt": 1340,
+      "stories": "1",
+      "exteriorWall": "Brick",
+      "totalRooms": 5,
+      "bedrooms": 2,
+      "fullBaths": 1,
+      "halfBaths": 0,
+      "fireplaces": 0,
+      "basement": "Full Basement",
+      "garageCars": 1
+    }
   },
   {
     "id": "wf-isabella-3778",
@@ -2527,6 +2998,21 @@
         "caption": "Hamilton County Auditor exterior photo ? 3778 Isabella Ave (Parcel 003900050048, built 1921).",
         "category": "county"
       }
-    ]
+    ],
+    "auditor": {
+      "parcelId": "039-0005-0048-00",
+      "auditorUrl": "https://wedge1.hcauditor.org/view/re/0390005004800/2025/summary",
+      "yearBuilt": 1921,
+      "finishedSqFt": 1514,
+      "stories": "2",
+      "exteriorWall": "Frame/Siding",
+      "totalRooms": 7,
+      "bedrooms": 3,
+      "fullBaths": 3,
+      "halfBaths": 0,
+      "fireplaces": 2,
+      "basement": "Full Basement",
+      "garageCars": 0
+    }
   }
 ]

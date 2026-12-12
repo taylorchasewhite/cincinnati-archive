@@ -1,5 +1,7 @@
 import { useMemo, useState } from 'react';
 import {
+  Building2,
+  Camera,
   Compass,
   FileImage,
   LayoutGrid,
@@ -7,7 +9,13 @@ import {
   MapPin,
   Search,
 } from 'lucide-react';
-import { getKindLabel, getStreetViewUrl, type FirthWork } from '../types';
+import {
+  formatAuditorCompact,
+  getKindLabel,
+  getStreetViewUrl,
+  hasCountyPhoto,
+  type FirthWork,
+} from '../types';
 
 interface CatalogViewProps {
   works: FirthWork[];
@@ -17,6 +25,7 @@ interface CatalogViewProps {
 export function CatalogView({ works, onSelectWork }: CatalogViewProps) {
   const [query, setQuery] = useState('');
   const [onlyDrawings, setOnlyDrawings] = useState(false);
+  const [onlyAuditorPhotos, setOnlyAuditorPhotos] = useState(false);
   const [neighborhood, setNeighborhood] = useState('all');
   const [style, setStyle] = useState('all');
   const [decade, setDecade] = useState('all');
@@ -34,11 +43,16 @@ export function CatalogView({ works, onSelectWork }: CatalogViewProps) {
     () => Array.from(new Set(works.map((w) => w.decade))).sort(),
     [works]
   );
+  const auditorPhotoCount = useMemo(
+    () => works.filter(hasCountyPhoto).length,
+    [works]
+  );
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return works.filter((w) => {
       if (onlyDrawings && !w.hasDrawing) return false;
+      if (onlyAuditorPhotos && !hasCountyPhoto(w)) return false;
       if (neighborhood !== 'all' && w.neighborhood !== neighborhood) return false;
       if (style !== 'all' && w.style !== style) return false;
       if (decade !== 'all' && w.decade !== decade) return false;
@@ -52,13 +66,15 @@ export function CatalogView({ works, onSelectWork }: CatalogViewProps) {
         w.client ?? '',
         w.planNumber ?? '',
         w.copyrightId ?? '',
+        w.auditor?.parcelId ?? '',
+        w.auditor?.exteriorWall ?? '',
         w.summary,
       ]
         .join(' ')
         .toLowerCase();
       return haystack.includes(q);
     });
-  }, [works, query, onlyDrawings, neighborhood, style, decade]);
+  }, [works, query, onlyDrawings, onlyAuditorPhotos, neighborhood, style, decade]);
 
   return (
     <div>
@@ -68,7 +84,7 @@ export function CatalogView({ works, onSelectWork }: CatalogViewProps) {
           <input
             type="search"
             className="wf-search"
-            placeholder="Search street, builder, client, plan #, copyright ID…"
+            placeholder="Search street, builder, parcel ID, plan #, copyright ID…"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
@@ -80,6 +96,14 @@ export function CatalogView({ works, onSelectWork }: CatalogViewProps) {
           onClick={() => setOnlyDrawings((v) => !v)}
         >
           <FileImage size={13} /> Drawings Only
+        </button>
+
+        <button
+          type="button"
+          className={`wf-chip ${onlyAuditorPhotos ? 'active' : ''}`}
+          onClick={() => setOnlyAuditorPhotos((v) => !v)}
+        >
+          <Camera size={13} /> Auditor Photos ({auditorPhotoCount})
         </button>
 
         <select
@@ -151,6 +175,7 @@ export function CatalogView({ works, onSelectWork }: CatalogViewProps) {
           {filtered.map((work) => {
             const thumb =
               work.images.find((i) => i.category === 'drawing') ?? work.images[0];
+            const specs = work.auditor ? formatAuditorCompact(work.auditor) : '';
             return (
               <article
                 key={work.id}
@@ -183,6 +208,7 @@ export function CatalogView({ works, onSelectWork }: CatalogViewProps) {
                       {work.neighborhood} · {work.style}
                     </span>
                   </div>
+                  {specs && <div className="wf-card-specs">{specs}</div>}
                   <p className="wf-card-summary">{work.summary}</p>
                 </div>
               </article>
@@ -197,7 +223,7 @@ export function CatalogView({ works, onSelectWork }: CatalogViewProps) {
                 <th>Year</th>
                 <th>Work / Address</th>
                 <th>Neighborhood</th>
-                <th>Style</th>
+                <th>Style &amp; Specs</th>
                 <th>Evidence</th>
                 <th>Builder / Plan #</th>
                 <th>Links</th>
@@ -206,6 +232,7 @@ export function CatalogView({ works, onSelectWork }: CatalogViewProps) {
             <tbody>
               {filtered.map((work) => {
                 const sv = getStreetViewUrl(work);
+                const specs = work.auditor ? formatAuditorCompact(work.auditor) : '';
                 return (
                   <tr key={work.id} onClick={() => onSelectWork(work)}>
                     <td style={{ fontFamily: 'var(--font-mono)', whiteSpace: 'nowrap' }}>
@@ -218,7 +245,14 @@ export function CatalogView({ works, onSelectWork }: CatalogViewProps) {
                       </div>
                     </td>
                     <td>{work.neighborhood}</td>
-                    <td>{work.style}</td>
+                    <td>
+                      <div>{work.style}</div>
+                      {specs && (
+                        <div style={{ fontSize: 11.5, color: 'var(--ink-muted)' }}>
+                          {specs}
+                        </div>
+                      )}
+                    </td>
                     <td>
                       <span className={`wf-badge wf-badge-${work.kind}`}>
                         {getKindLabel(work.kind)}
@@ -236,19 +270,37 @@ export function CatalogView({ works, onSelectWork }: CatalogViewProps) {
                           {work.copyrightId}
                         </div>
                       )}
+                      {work.auditor?.parcelId && (
+                        <div style={{ fontFamily: 'var(--font-mono)', color: 'var(--ink-muted)' }}>
+                          Parcel {work.auditor.parcelId}
+                        </div>
+                      )}
                     </td>
                     <td onClick={(e) => e.stopPropagation()}>
-                      {sv && (
-                        <a
-                          className="wf-btn"
-                          style={{ padding: '4px 8px', fontSize: 11.5 }}
-                          href={sv}
-                          target="_blank"
-                          rel="noreferrer"
-                        >
-                          <Compass size={12} /> Street View
-                        </a>
-                      )}
+                      <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+                        {sv && (
+                          <a
+                            className="wf-btn"
+                            style={{ padding: '4px 8px', fontSize: 11.5 }}
+                            href={sv}
+                            target="_blank"
+                            rel="noreferrer"
+                          >
+                            <Compass size={12} /> Street View
+                          </a>
+                        )}
+                        {work.auditor && (
+                          <a
+                            className="wf-btn"
+                            style={{ padding: '4px 8px', fontSize: 11.5 }}
+                            href={work.auditor.auditorUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                          >
+                            <Building2 size={12} /> Auditor
+                          </a>
+                        )}
+                      </div>
                     </td>
                   </tr>
                 );
