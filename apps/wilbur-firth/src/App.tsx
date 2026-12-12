@@ -52,6 +52,7 @@ function parseInitialParams(): {
   mode: ViewMode;
   embedId: string;
   siteMode: SiteMode;
+  initialWorkId: string | null;
 } {
   const params = new URLSearchParams(window.location.search);
   const isEmbed = params.get('embed') === '1' || params.get('embed') === 'true';
@@ -59,6 +60,7 @@ function parseInitialParams(): {
   const mode: ViewMode =
     rawMode && rawMode in MODE_META ? rawMode : isEmbed ? 'drawings' : 'map';
   const embedId = params.get('embedId') || `wf-${mode}`;
+  const initialWorkId = params.get('work');
 
   const rawTheme = params.get('theme') || params.get('siteMode');
   let siteMode: SiteMode = 'modern';
@@ -75,15 +77,24 @@ function parseInitialParams(): {
     }
   }
 
-  return { isEmbed, mode, embedId, siteMode };
+  return { isEmbed, mode, embedId, siteMode, initialWorkId };
 }
 
 export default function App() {
-  const [{ isEmbed, mode: initialMode, embedId, siteMode: initialSiteMode }] =
-    useState(parseInitialParams);
+  const [
+    {
+      isEmbed,
+      mode: initialMode,
+      embedId,
+      siteMode: initialSiteMode,
+      initialWorkId,
+    },
+  ] = useState(parseInitialParams);
   const [mode, setMode] = useState<ViewMode>(initialMode);
   const [siteMode, setSiteMode] = useState<SiteMode>(initialSiteMode);
-  const [selectedWork, setSelectedWork] = useState<FirthWork | null>(null);
+  const [selectedWork, setSelectedWork] = useState<FirthWork | null>(() =>
+    initialWorkId ? WORKS.find((w) => w.id === initialWorkId) ?? null : null
+  );
   const [lightbox, setLightbox] = useState<{
     images: WorkImage[];
     index: number;

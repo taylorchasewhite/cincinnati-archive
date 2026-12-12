@@ -71,13 +71,13 @@ export function TimelineView({ works, corpus }: TimelineViewProps) {
       xaxis: {
         categories: yearlyData.years.map(String),
         tickAmount: 12,
-        labels: { style: { colors: '#52646e', fontSize: '11px' } },
+        labels: { style: { colors: '#4b6075', fontSize: '11px' } },
       },
       yaxis: {
-        title: { text: 'Records / Year', style: { color: '#52646e', fontSize: '11px' } },
-        labels: { style: { colors: '#52646e', fontSize: '11px' } },
+        title: { text: 'Records / Year', style: { color: '#4b6075', fontSize: '11px' } },
+        labels: { style: { colors: '#4b6075', fontSize: '11px' } },
       },
-      grid: { borderColor: '#e6ebe7', strokeDashArray: 3 },
+      grid: { borderColor: '#d2dfec', strokeDashArray: 3 },
       legend: { position: 'top', horizontalAlign: 'left' },
       tooltip: { shared: true, intersect: false },
     });

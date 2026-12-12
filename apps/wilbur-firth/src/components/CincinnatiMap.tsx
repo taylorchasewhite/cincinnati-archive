@@ -21,9 +21,9 @@ type MapFilter = 'all' | 'drawings' | 'auditor';
 
 const PIN_COLORS: Record<WorkKind, string> = {
   drawing: '#c58a2c',
-  floorplan: '#0091ea',
+  floorplan: '#008ee6',
   record: '#7c4dff',
-  commission: '#24352e',
+  commission: '#004f82',
   holding: '#607d8b',
 };
 

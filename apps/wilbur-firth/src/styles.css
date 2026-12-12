@@ -1,19 +1,19 @@
 :root {
-  --paper: #faf8f2;
-  --paper-alt: #f2efe5;
+  --paper: #f4f7fb;
+  --paper-alt: #eaf1f8;
   --card: #ffffff;
-  --ink: #1e2f38;
-  --ink-muted: #52646e;
-  --forest: #24352e;
-  --forest-soft: #e6eee9;
-  --brass: #9a6b2f;
-  --brass-soft: #f7efe2;
-  --altitude: #0091ea;
-  --border: #d5dfd7;
-  --border-strong: #b6c5ba;
+  --ink: #1e293b;
+  --ink-muted: #4b6075;
+  --forest: #004f82;
+  --forest-soft: #e6f3fe;
+  --brass: #006fb4;
+  --brass-soft: #fef4e2;
+  --altitude: #008ee6;
+  --border: #d2dfec;
+  --border-strong: #a9c4dc;
   --radius: 10px;
-  --shadow: 0 2px 12px rgba(30, 47, 56, 0.06);
-  --shadow-lg: 0 12px 36px rgba(20, 34, 42, 0.16);
+  --shadow: 0 2px 12px rgba(0, 47, 81, 0.06);
+  --shadow-lg: 0 12px 36px rgba(0, 47, 81, 0.16);
   --font-serif: 'Cormorant Garamond', Georgia, serif;
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
@@ -194,7 +194,7 @@ body.is-embed {
 .wf-tab.active {
   background: var(--forest);
   color: #ffffff;
-  box-shadow: 0 1px 4px rgba(36, 53, 46, 0.25);
+  box-shadow: 0 1px 4px rgba(0, 79, 130, 0.25);
 }
 
 .wf-embed-bar {
@@ -284,8 +284,8 @@ body.is-embed {
 
 .wf-search:focus {
   outline: none;
-  border-color: var(--forest);
-  box-shadow: 0 0 0 3px rgba(36, 53, 46, 0.1);
+  border-color: var(--altitude);
+  box-shadow: 0 0 0 3px rgba(0, 142, 230, 0.14);
 }
 
 .wf-select {
@@ -377,7 +377,7 @@ body.is-embed {
 .wf-badge-commission {
   background: var(--forest-soft);
   color: var(--forest);
-  border: 1px solid #bfd3c6;
+  border: 1px solid #b3d7f5;
 }
 
 .wf-badge-holding {
@@ -540,7 +540,7 @@ body.is-embed {
 }
 
 .wf-btn-primary:hover {
-  background: #1a2822;
+  background: #003a61;
 }
 
 /* Cards Grid (Catalog) */
@@ -595,8 +595,8 @@ body.is-embed {
     -45deg,
     var(--paper-alt),
     var(--paper-alt) 10px,
-    #eae6d9 10px,
-    #eae6d9 20px
+    #dde7f2 10px,
+    #dde7f2 20px
   );
 }
 
@@ -638,7 +638,7 @@ body.is-embed {
 }
 
 .wf-table tbody tr:hover {
-  background: #f5f9f6;
+  background: #eef5fc;
 }
 
 /* Map View */
