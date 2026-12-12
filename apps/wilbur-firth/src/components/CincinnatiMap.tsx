@@ -56,8 +56,17 @@ export function CincinnatiMap({
     visibleWorks.find((w) => w.id === selectedId) ?? visibleWorks[0] ?? null;
 
   const containerRef = useRef<HTMLDivElement | null>(null);
+  const sidebarRef = useRef<HTMLElement | null>(null);
   const mapRef = useRef<L.Map | null>(null);
   const layerRef = useRef<L.LayerGroup | null>(null);
+  const [showAltPhoto, setShowAltPhoto] = useState(false);
+
+  useEffect(() => {
+    setShowAltPhoto(false);
+    if (sidebarRef.current) {
+      sidebarRef.current.scrollTop = 0;
+    }
+  }, [selected?.id]);
 
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
@@ -192,17 +201,55 @@ export function CincinnatiMap({
           </div>
         </div>
 
-        <aside className="wf-map-sidebar">
+        <aside ref={sidebarRef} className="wf-map-sidebar">
           {selected ? (
             <>
-              <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+              {orderedImages[0] && (() => {
+                const altImage = drawings.length > 0 && otherImages.length > 0 ? otherImages[0] : null;
+                const activeImage = showAltPhoto && altImage ? altImage : orderedImages[0];
+                const activeIndex = orderedImages.indexOf(activeImage);
+                return (
+                  <div
+                    className="wf-drawing-stage wf-map-sidebar-photo"
+                    onClick={() =>
+                      onOpenLightbox(orderedImages, activeIndex >= 0 ? activeIndex : 0, selected.title)
+                    }
+                  >
+                    <img
+                      src={activeImage.src}
+                      alt={activeImage.alt}
+                      loading="eager"
+                    />
+                    <div className="wf-stage-controls">
+                      {altImage && (
+                        <button
+                          type="button"
+                          className="wf-stage-btn"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setShowAltPhoto((v) => !v);
+                          }}
+                        >
+                          {showAltPhoto ? 'Show Drawing' : 'Compare Photo'}
+                        </button>
+                      )}
+                      <span className="wf-stage-btn">
+                        <ZoomIn size={12} /> {orderedImages.length}{' '}
+                        {orderedImages.length === 1 ? 'photo' : 'images'}
+                      </span>
+                    </div>
+                  </div>
+                );
+              })()}
+
+              <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
                 <span className={`wf-badge wf-badge-${selected.kind}`}>
                   {getKindLabel(selected.kind)}
                 </span>
                 <span className="wf-card-year">{selected.dateLabel}</span>
               </div>
 
-              <h3 className="wf-card-title" style={{ fontSize: 23 }}>
+              <h3 className="wf-card-title" style={{ fontSize: 20 }}>
                 {selected.title}
               </h3>
 
@@ -210,26 +257,6 @@ export function CincinnatiMap({
                 <MapPin size={13} />
                 <span>{selected.address}</span>
               </div>
-
-              {orderedImages[0] && (
-                <div
-                  className="wf-drawing-stage"
-                  style={{ borderRadius: 8 }}
-                  onClick={() => onOpenLightbox(orderedImages, 0, selected.title)}
-                >
-                  <img
-                    src={orderedImages[0].src}
-                    alt={orderedImages[0].alt}
-                    loading="lazy"
-                  />
-                  <div className="wf-stage-controls">
-                    <span className="wf-stage-btn">
-                      <ZoomIn size={12} /> {orderedImages.length}{' '}
-                      {orderedImages.length === 1 ? 'photo / scan' : 'photos / scans'}
-                    </span>
-                  </div>
-                </div>
-              )}
 
               <p style={{ margin: 0, fontSize: 13, color: 'var(--ink)' }}>
                 {selected.summary}
