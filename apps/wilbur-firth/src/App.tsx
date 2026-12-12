@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react';
 import {
   BarChart3,
   BookOpen,
-  ExternalLink,
   FileImage,
   Map as MapIcon,
 } from 'lucide-react';
@@ -137,11 +136,11 @@ export default function App() {
     if (!isEmbed) return;
     document.body.classList.add('is-embed');
     const postHeight = () => {
+      const target = shellRef.current;
       const h = Math.ceil(
-        Math.max(
-          document.documentElement.scrollHeight,
-          shellRef.current?.offsetHeight ?? 0
-        )
+        target
+          ? target.getBoundingClientRect().height
+          : document.documentElement.scrollHeight
       );
       window.parent.postMessage(
         { type: 'cincinnati-archive:resize', embedId, height: h },
@@ -152,18 +151,19 @@ export default function App() {
     postHeight();
     const ro = new ResizeObserver(postHeight);
     if (shellRef.current) ro.observe(shellRef.current);
-    const timer = window.setInterval(postHeight, 800);
+    const timer = window.setInterval(postHeight, 1000);
+    window.addEventListener('load', postHeight);
     return () => {
       document.body.classList.remove('is-embed');
       ro.disconnect();
       window.clearInterval(timer);
+      window.removeEventListener('load', postHeight);
     };
-  }, [isEmbed, embedId, mode]);
+  }, [isEmbed, embedId, mode, siteMode]);
 
   const drawingCount = WORKS.filter((w) => w.hasDrawing).length;
   const auditorPhotoCount = WORKS.filter(hasCountyPhoto).length;
   const mappedCount = WORKS.filter((w) => w.lat != null && w.lng != null).length;
-  const fullArchiveUrl = `${window.location.origin}${window.location.pathname}?mode=${mode}`;
 
   const renderActiveView = () => {
     switch (mode) {
@@ -190,31 +190,27 @@ export default function App() {
       case 'explorer':
         return <CatalogView works={WORKS} onSelectWork={setSelectedWork} />;
       case 'timeline':
-        return <TimelineView works={WORKS} corpus={CORPUS} />;
+        return <TimelineView works={WORKS} corpus={CORPUS} siteMode={siteMode} />;
     }
   };
 
   return (
     <div ref={shellRef} className={`wf-shell ${isEmbed ? 'is-embed' : ''}`}>
       {isEmbed ? (
-        <>
-          <div className="wf-embed-bar">
-            <h2 className="wf-embed-title">{MODE_META[mode].embedHeading}</h2>
-            <a
-              className="wf-embed-link"
-              href={fullArchiveUrl}
-              target="_blank"
-              rel="noreferrer"
-            >
-              <ExternalLink size={12} /> Open Full Archive
-            </a>
-          </div>
-          <div className="wf-embed-body">{renderActiveView()}</div>
-        </>
+        <div className="wf-embed-content">{renderActiveView()}</div>
       ) : (
         <>
           <header className="wf-hero">
-            <div className="wf-eyebrow">Cincinnati Architectural Archive · 1889–1959</div>
+            <div className="wf-eyebrow">
+              <a
+                href="https://taylorchasewhite.com/wilbur-firth-architectural-drawings-plans-archive"
+                className="wf-back-link"
+              >
+                &larr; taylorchasewhite.com
+              </a>
+              <span aria-hidden="true"> · </span>
+              <span>Cincinnati Architectural Archive · 1889–1959</span>
+            </div>
             <h1>Wilbur M. Firth — Architectural Drawings & Works</h1>
             <p className="wf-hero-sub">
               An interactive visual repository of Cincinnati residential architect Wilbur M.

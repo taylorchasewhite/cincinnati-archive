@@ -97,11 +97,12 @@ export function WorkDetailDrawer({
             </div>
             <h2
               style={{
-                fontFamily: 'var(--font-serif)',
-                fontSize: 28,
-                lineHeight: 1.15,
+                fontFamily: 'var(--tcw-font-heading, var(--font-heading))',
+                fontSize: 22,
+                fontWeight: 700,
+                lineHeight: 1.2,
                 margin: 0,
-                color: 'var(--forest)',
+                color: 'var(--ink-strong)',
               }}
             >
               {work.title}

@@ -6,6 +6,7 @@ import type { CorpusRecord, FirthWork } from '../types';
 interface TimelineViewProps {
   works: FirthWork[];
   corpus: CorpusRecord[];
+  siteMode?: 'modern' | 'vintage';
 }
 
 // Taylor's standard Graph Colors palette
@@ -19,7 +20,7 @@ const GRAPH_COLORS = [
   '#ff9200', // Tangerine
 ];
 
-export function TimelineView({ works, corpus }: TimelineViewProps) {
+export function TimelineView({ works, corpus, siteMode = 'modern' }: TimelineViewProps) {
   const chartEl = useRef<HTMLDivElement | null>(null);
   const [selectedDecade, setSelectedDecade] = useState<string>('all');
   const [query, setQuery] = useState('');
@@ -52,12 +53,19 @@ export function TimelineView({ works, corpus }: TimelineViewProps) {
 
   useEffect(() => {
     if (!chartEl.current) return;
+    const isVintage = siteMode === 'vintage';
+    const axisColor = isVintage ? '#555555' : '#555f58';
+    const gridColor = isVintage ? '#c8c1ad' : '#d4dcd9';
+    const fontFamily = isVintage
+      ? '"Times New Roman", Times, Georgia, serif'
+      : 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif';
     const chart = new ApexCharts(chartEl.current, {
       chart: {
         type: 'bar',
         height: 290,
         toolbar: { show: false },
-        fontFamily: 'Inter, sans-serif',
+        fontFamily,
+        animations: { enabled: !isVintage },
       },
       colors: [GRAPH_COLORS[0], GRAPH_COLORS[2]],
       series: [
@@ -65,20 +73,20 @@ export function TimelineView({ works, corpus }: TimelineViewProps) {
         { name: 'Cataloged Works & Drawings', data: yearlyData.curated },
       ],
       plotOptions: {
-        bar: { columnWidth: '72%', borderRadius: 2 },
+        bar: { columnWidth: '72%', borderRadius: isVintage ? 0 : 2 },
       },
       dataLabels: { enabled: false },
       xaxis: {
         categories: yearlyData.years.map(String),
         tickAmount: 12,
-        labels: { style: { colors: '#4b6075', fontSize: '11px' } },
+        labels: { style: { colors: axisColor, fontSize: '11px' } },
       },
       yaxis: {
-        title: { text: 'Records / Year', style: { color: '#4b6075', fontSize: '11px' } },
-        labels: { style: { colors: '#4b6075', fontSize: '11px' } },
+        title: { text: 'Records / Year', style: { color: axisColor, fontSize: '11px' } },
+        labels: { style: { colors: axisColor, fontSize: '11px' } },
       },
-      grid: { borderColor: '#d2dfec', strokeDashArray: 3 },
-      legend: { position: 'top', horizontalAlign: 'left' },
+      grid: { borderColor: gridColor, strokeDashArray: 3 },
+      legend: { position: 'top', horizontalAlign: 'left', labels: { colors: axisColor } },
       tooltip: { shared: true, intersect: false },
     });
 
@@ -86,7 +94,7 @@ export function TimelineView({ works, corpus }: TimelineViewProps) {
     return () => {
       chart.destroy();
     };
-  }, [yearlyData]);
+  }, [yearlyData, siteMode]);
 
   const decades = ['all', '1910s', '1920s', '1930s', '1940s', '1950s', '1960s+'];
 
